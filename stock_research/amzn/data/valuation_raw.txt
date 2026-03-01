@@ -1,0 +1,45 @@
+
+======================================================================
+  VALUATION ANALYSIS — AMZN
+======================================================================
+
+── Current Snapshot ──
+  Price:          $210.00
+  Market Cap:     $2254.33B
+  Net Debt:       $55.52B
+  EV:             $2309.85B
+  LTM Revenue:    $716.92B
+  LTM Gross Margin: 50.3%
+  EV/LTM Revenue: 3.22x
+  LTM Rev Growth: 13.6%
+
+── Implied Price at EV/NTM Revenue Multiples ──
+  NTM Revenue Estimate: $806.86B
+
+  Multiple    Implied EV   Implied Price  vs Current
+        4x  $  3227.44B    $    295.48       +40.7%
+        5x  $  4034.30B    $    370.64       +76.5%
+        6x  $  4841.16B    $    445.80      +112.3%
+        7x  $  5648.02B    $    520.96      +148.1%
+        8x  $  6454.88B    $    596.13      +183.9%
+       10x  $  8068.60B    $    746.45      +255.5%
+       12x  $  9682.32B    $    896.77      +327.0%
+       15x  $ 12102.89B    $   1122.26      +434.4%
+
+── 3-Year Price Target Scenarios ──
+  (Terminal EV/Revenue approach, 3-year horizon)
+
+    Scenario     3yr Rev   EV Mult     2028 EV    Target    Upside
+      Bull 🐂  $1692.11B       10x  $16921.07B  $1179.10  +461.5%
+      Base 📊  $1465.13B        7x  $10255.94B  $674.85  +221.4%
+      Bear 🐻  $1133.58B        4x  $4534.32B  $279.93   +33.3%
+
+── Quarterly Revenue & Gross Profit Trend ──
+
+       Quarter     Revenue   GrossProfit     GM%        OpCF
+    2025-12-31  $213386.0M    $103427.0M   48.5%  $+54459.0M
+    2025-09-30  $180169.0M    $ 91499.0M   50.8%  $+35525.0M
+    2025-06-30  $167702.0M    $ 86893.0M   51.8%  $+32515.0M
+    2025-03-31  $155667.0M    $ 78691.0M   50.6%  $+17015.0M
+    2024-12-31  $187792.0M    $ 88899.0M   47.3%  $+45636.0M
+

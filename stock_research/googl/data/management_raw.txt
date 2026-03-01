@@ -1,0 +1,57 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — GOOGL
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                   Name  Position URL Most Recent Transaction Latest Transaction Date  Shares Owned Indirectly  Position Indirect Date
+0       HENNESSY JOHN L  Director                        Sale              2026-02-13                    20624              1770940800
+1  SHRIRAM KAVITARK RAM  Director                  Stock Gift              2025-12-09                  1474890              1765238400
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m      Shares  Trans
+0                      Purchases    282708.0      2
+1                          Sales      1200.0      2
+2    Net Shares Purchased (Sold)    281508.0      4
+3      Total Insider Shares Held  97864744.0   <NA>
+4  % Net Shares Purchased (Sold)       0.003   <NA>
+5                   % Buy Shares       0.003   <NA>
+6                  % Sell Shares         0.0   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-02-13 0  HENNESSY JOHN L                 Director                      SELL ⬇️                600  $     184,037
+  2026-01-13 0  HENNESSY JOHN L                 Director                      SELL ⬇️                600  $     202,514
+  2025-12-09 0  SHRIRAM KAVITARK RAM            Director                      GIFT                39,200           N/A
+  2025-09-25 0  SHRIRAM KAVITARK RAM            Director                      GIFT               243,508           N/A
+  2025-08-15 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             26,000  $   5,330,000
+  2025-07-18 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             33,566  $   6,235,220
+  2025-05-22 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             19,500  $   3,412,500
+  2025-02-18 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             53,066  $   9,810,567
+  2025-01-31 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             26,000  $   5,330,000
+  2025-01-13 0  HENNESSY JOHN L                 Director                      SELL ⬇️              1,500  $     284,693
+  2024-12-18 0  SHRIRAM KAVITARK RAM            Director                      GIFT                65,400           N/A
+  2024-12-12 0  HENNESSY JOHN L                 Director                      SELL ⬇️              1,500  $     291,336
+  2024-12-10 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             72,500  $  13,413,721
+  2024-11-12 0  HENNESSY JOHN L                 Director                      SELL ⬇️              1,500  $     271,125
+  2024-11-07 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             19,500  $   3,459,495
+  2024-10-30 0  SHRIRAM KAVITARK RAM            Director                      SELL ⬇️             19,500  $   3,525,210
+  2024-10-14 0  HENNESSY JOHN L                 Director                      SELL ⬇️              1,500  $     247,432
+  2024-10-10 0  SHRIRAM KAVITARK RAM            Director                      GIFT               391,400           N/A
+  2024-09-23 0  HENNESSY JOHN L                 Director                      SELL ⬇️                700  $     115,500
+  2024-09-12 0  HENNESSY JOHN L                 Director                      SELL ⬇️                800  $     123,003
+  2024-08-16 0  HENNESSY JOHN L                 Director                      SELL ⬇️                700  $     115,500
+  2024-08-12 0  HENNESSY JOHN L                 Director                      SELL ⬇️                800  $     130,421
+  2024-07-12 0  HENNESSY JOHN L                 Director                      SELL ⬇️              1,500  $     278,775
+  2024-07-03 0  HENNESSY JOHN L                 Director                      AWARD                2,790           N/A
+  2024-06-12 0  HENNESSY JOHN L                 Director                      SELL ⬇️                836  $     148,124
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  SHRIRAM KAVITARK RAM                      269,632  $  50,516,713       8
+  HENNESSY JOHN L                            12,536  $   2,392,460      12
+

@@ -1,0 +1,133 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — NVDA
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                    Name                 Position URL Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date  Shares Owned Indirectly  Position Indirect Date  positionSummary  positionSummaryDate
+0          DABIRI JOHN O                 Director                        Sale              2025-11-24                17792.0           2025-11-24                      NaN                     NaN              NaN                  NaN
+1         DRELL PERSIS S                 Director                        Sale              2025-09-19                    NaN                  NaT                 142627.0            1.758240e+09              NaN                  NaN
+2         HUANG JEN-HSUN  Chief Executive Officer                  Stock Gift              2025-12-17                    NaN                  NaT              290216000.0            1.765930e+09              NaN                  NaN
+3     JONES HARVEY C JR.                 Director                        Sale              2025-12-15                    NaN                  NaT                7003690.0            1.765757e+09              NaN                  NaN
+4       KRESS COLETTE M.  Chief Financial Officer                        Sale              2026-02-04                    NaN                  NaT                      NaN                     NaN        4784340.0         1.770163e+09
+5            PURI AJAY K                  Officer                        Sale              2026-01-21                    NaN                  NaT                4221140.0            1.768954e+09              NaN                  NaN
+6  ROBERTSON DONALD F JR                  Officer                        Sale              2026-01-02               346860.0           2026-01-02                      NaN                     NaN              NaN                  NaN
+7       SEAWELL A BROOKE                 Director                        Sale              2025-12-02                    NaN                  NaT                2507140.0            1.764634e+09              NaN                  NaN
+8      SHOQUIST DEBORA C                  Officer                        Sale              2025-12-12                    NaN                  NaT                1900920.0            1.765498e+09              NaN                  NaN
+9         STEVENS MARK A                 Director                        Sale              2025-12-19                    NaN                  NaT               34182600.0            1.766102e+09              NaN                  NaN
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m        Shares  Trans
+0                      Purchases     4415192.0      9
+1                          Sales     6276141.0     39
+2    Net Shares Purchased (Sold)    -1860949.0     48
+3      Total Insider Shares Held  1058022016.0   <NA>
+4  % Net Shares Purchased (Sold)        -0.002   <NA>
+5                   % Buy Shares         0.004   <NA>
+6                  % Sell Shares         0.006   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-02-04 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             47,640  $   8,371,233
+  2026-01-21 0  PURI AJAY K                     Officer                       SELL ⬇️            200,000  $  36,007,160
+  2026-01-13 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             47,640  $   8,809,582
+  2026-01-07 0  PURI AJAY K                     Officer                       SELL ⬇️            200,000  $  37,563,619
+  2026-01-02 0  ROBERTSON DONALD F JR           Officer                       SELL ⬇️             80,000  $  15,187,742
+  2025-12-19 0  ROBERTSON DONALD F JR           Officer                       SELL ⬇️             24,590  $   4,425,727
+  2025-12-19 0  STEVENS MARK A                  Director                      SELL ⬇️            222,500  $  40,087,380
+  2025-12-18 0  STEVENS MARK A                  Director                      GIFT               258,650           N/A
+  2025-12-17 0  HUANG JEN-HSUN                  Chief Executive Officer       GIFT               141,488           N/A
+  2025-12-17 0  KRESS COLETTE M.                Chief Financial Officer       GIFT               113,182           N/A
+  2025-12-15 0  JONES HARVEY C JR.              Director                      SELL ⬇️            250,000  $  44,333,450
+  2025-12-12 0  SHOQUIST DEBORA C               Officer                       SELL ⬇️            229,840  $  41,414,515
+  2025-12-12 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             50,500  $   8,994,793
+  2025-12-09 0  SHOQUIST DEBORA C               Officer                       SELL ⬇️             80,000  $  14,771,657
+  2025-12-05 0  STEVENS MARK A                  Director                      SELL ⬇️            350,000  $  63,604,065
+  2025-12-02 0  SEAWELL A BROOKE                Director                      SELL ⬇️             12,728  $   2,341,117
+  2025-11-24 0  SEAWELL A BROOKE                Director                      GIFT               520,000           N/A
+  2025-11-24 0  DABIRI JOHN O                   Director                      SELL ⬇️                626  $     112,317
+  2025-11-03 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             47,640  $   9,924,869
+  2025-10-29 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️             25,000  $   5,197,790
+  2025-10-28 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            125,000  $  23,558,262
+  2025-10-23 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  40,734,400
+  2025-10-21 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             47,640  $   8,642,640
+  2025-10-20 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  41,058,402
+  2025-10-15 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  41,338,563
+  2025-10-10 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  42,885,101
+  2025-10-07 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  42,050,639
+  2025-10-02 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  42,093,301
+  2025-09-29 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  40,233,721
+  2025-09-24 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  40,206,353
+  2025-09-19 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  39,181,549
+  2025-09-19 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             50,500  $   8,908,172
+  2025-09-19 0  DRELL PERSIS S                  Director                      SELL ⬇️             40,000  $   7,106,120
+  2025-09-19 0  ROBERTSON DONALD F JR           Officer                       SELL ⬇️              3,500  $     617,298
+  2025-09-19 0  STEVENS MARK A                  Director                      SELL ⬇️            350,000  $  61,737,305
+  2025-09-18 0  JONES HARVEY C JR.              Director                      SELL ⬇️            250,000  $  44,053,700
+  2025-09-16 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  39,748,232
+  2025-09-15 0  HUANG JEN-HSUN                  Chief Executive Officer       GIFT             1,125,000           N/A
+  2025-09-12 0  NEAL STEPHEN C.                 Director                      SELL ⬇️             28,000  $   4,972,344
+  2025-09-12 0  STEVENS MARK A                  Director                      SELL ⬇️            497,797  $  88,558,438
+  2025-09-11 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  39,283,743
+  2025-09-08 0  COXE TENCH C                    Director                      GIFT             1,000,000           N/A
+  2025-09-08 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  38,014,347
+  2025-09-03 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  38,609,667
+  2025-09-03 0  HUDSON BEACH DAWN E             Director                      SELL ⬇️             90,000  $  15,381,065
+  2025-08-29 0  SEAWELL A BROOKE                Director                      GIFT             1,200,000           N/A
+  2025-08-29 0  SHOQUIST DEBORA C               Officer                       GIFT                55,172           N/A
+  2025-08-29 0  NEAL STEPHEN C.                 Director                      GIFT                 1,700           N/A
+  2025-08-15 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            150,000  $  27,118,544
+  2025-08-13 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  40,959,534
+  2025-08-08 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  40,657,554
+  2025-08-05 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  39,779,894
+  2025-08-04 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             47,640  $   8,482,566
+  2025-07-31 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  40,180,274
+  2025-07-28 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  39,155,010
+  2025-07-23 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  38,220,744
+  2025-07-18 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  38,711,762
+  2025-07-15 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  37,594,046
+  2025-07-15 0  KRESS COLETTE M.                Chief Financial Officer       SELL ⬇️             47,650  $   8,142,671
+  2025-07-14 0  SEAWELL A BROOKE                Director                      SELL ⬇️             96,904  $  15,999,906
+  2025-07-10 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  36,430,013
+  2025-07-10 0  SEAWELL A BROOKE                Director                      SELL ⬇️            148,402  $  23,999,797
+  2025-07-07 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  35,553,992
+  2025-07-07 0  SEAWELL A BROOKE                Director                      SELL ⬇️            101,925  $  15,999,789
+  2025-07-01 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            225,000  $  35,161,723
+  2025-07-01 0  SEAWELL A BROOKE                Director                      SELL ⬇️            102,652  $  15,999,848
+  2025-06-27 0  SEAWELL A BROOKE                Director                      SELL ⬇️            155,209  $  23,999,683
+  2025-06-26 0  DRELL PERSIS S                  Director                      AWARD                1,799           N/A
+  2025-06-26 0  OCHOA ELLEN                     Director                      AWARD                1,799           N/A
+  2025-06-26 0  SHAH AARTI S                    Director                      AWARD                1,799           N/A
+  2025-06-26 0  NEAL STEPHEN C.                 Director                      AWARD                1,799           N/A
+  2025-06-26 0  DABIRI JOHN O                   Director                      AWARD                1,799           N/A
+  2025-06-26 0  JONES HARVEY C JR.              Director                      AWARD                1,799           N/A
+  2025-06-26 0  LORA MELISSA                    Director                      AWARD                1,799           N/A
+  2025-06-26 0  SEAWELL A BROOKE                Director                      AWARD                1,799           N/A
+  2025-06-26 0  COXE TENCH C                    Director                      AWARD                1,799           N/A
+  2025-06-26 0  HUDSON BEACH DAWN E             Director                      AWARD                1,799           N/A
+  2025-06-26 0  HUANG JEN-HSUN                  Chief Executive Officer       SELL ⬇️            200,000  $  30,465,420
+  2025-06-26 0  STEVENS MARK A                  Director                      AWARD                1,799           N/A
+  2025-06-26 0  BURGESS ROBERT KENNETH          Director                      AWARD                1,799           N/A
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  HUANG JEN-HSUN                         10,800,000  $1,607,718,560      49
+  STEVENS MARK A                          4,874,353  $ 727,408,844      13
+  COXE TENCH C                            4,000,000  $ 509,809,558       3
+  SEAWELL A BROOKE                          783,250  $ 122,339,875       7
+  PURI AJAY K                               705,000  $ 117,812,551       5
+  KRESS COLETTE M.                          637,350  $ 102,147,147      12
+  JONES HARVEY C JR.                        500,000  $  88,387,150       2
+  SHOQUIST DEBORA C                         309,840  $  56,186,172       2
+  ROBERTSON DONALD F JR                     126,090  $  22,535,889       7
+  HUDSON BEACH DAWN E                        90,000  $  15,381,065       1
+  BURGESS ROBERT KENNETH                    103,324  $  12,899,225       2
+  DRELL PERSIS S                             40,000  $   7,106,120       1
+  NEAL STEPHEN C.                            28,000  $   4,972,344       1
+  SHAH AARTI S                               20,000  $   2,368,377       1
+  DABIRI JOHN O                               4,665  $     598,527       4
+

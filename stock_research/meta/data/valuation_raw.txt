@@ -1,0 +1,45 @@
+
+======================================================================
+  VALUATION ANALYSIS — META
+======================================================================
+
+── Current Snapshot ──
+  Price:          $648.18
+  Market Cap:     $1417.68B
+  Net Debt:       $3.49B
+  EV:             $1421.17B
+  LTM Revenue:    $200.97B
+  LTM Gross Margin: 82.0%
+  EV/LTM Revenue: 7.07x
+  LTM Rev Growth: 23.8%
+
+── Implied Price at EV/NTM Revenue Multiples ──
+  NTM Revenue Estimate: $251.11B
+
+  Multiple    Implied EV   Implied Price  vs Current
+        4x  $  1004.45B    $    457.65       -29.4%
+        5x  $  1255.56B    $    572.46       -11.7%
+        6x  $  1506.68B    $    687.27        +6.0% ←
+        7x  $  1757.79B    $    802.08       +23.7%
+        8x  $  2008.90B    $    916.89       +41.5%
+       10x  $  2511.13B    $   1146.52       +76.9%
+       12x  $  3013.35B    $   1376.14      +112.3%
+       15x  $  3766.69B    $   1720.57      +165.4%
+
+── 3-Year Price Target Scenarios ──
+  (Terminal EV/Revenue approach, 3-year horizon)
+
+    Scenario     3yr Rev   EV Mult     2028 EV    Target    Upside
+      Bull 🐂  $ 526.62B       10x  $5266.21B  $1807.39  +178.8%
+      Base 📊  $ 455.98B        7x  $3191.87B  $1037.15   +60.0%
+      Bear 🐻  $ 352.79B        4x  $1411.18B  $433.90   -33.1%
+
+── Quarterly Revenue & Gross Profit Trend ──
+
+       Quarter     Revenue   GrossProfit     GM%        OpCF
+    2025-12-31  $59893.0M    $ 48987.0M   81.8%  $+36214.0M
+    2025-09-30  $51242.0M    $ 42036.0M   82.0%  $+29999.0M
+    2025-06-30  $47516.0M    $ 39025.0M   82.1%  $+25561.0M
+    2025-03-31  $42314.0M    $ 34742.0M   82.1%  $+24026.0M
+    2024-12-31  $48385.0M    $ 39546.0M   81.7%  $+27988.0M
+

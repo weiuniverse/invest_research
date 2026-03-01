@@ -1,0 +1,47 @@
+
+======================================================================
+  VALUATION ANALYSIS — GOOGL
+======================================================================
+
+── Current Snapshot ──
+  Price:          $311.76
+  Market Cap:     $1815.07B
+  Net Debt:       $-59.85B
+  EV:             $1755.22B
+  LTM Revenue:    $402.84B
+  LTM Gross Margin: 59.7%
+  EV/LTM Revenue: 4.36x
+  LTM Rev Growth: 18.0%
+
+── Implied Price at EV/NTM Revenue Multiples ──
+  NTM Revenue Estimate: $470.32B
+
+  Multiple    Implied EV   Implied Price  vs Current
+        4x  $  1881.30B    $    333.42        +6.9% ←
+        5x  $  2351.62B    $    414.20       +32.9%
+        6x  $  2821.94B    $    494.98       +58.8%
+        7x  $  3292.27B    $    575.77       +84.7%
+        8x  $  3762.59B    $    656.55      +110.6%
+       10x  $  4703.24B    $    818.12      +162.4%
+       12x  $  5643.89B    $    979.69      +214.2%
+       15x  $  7054.86B    $   1222.04      +292.0%
+
+── 3-Year Price Target Scenarios ──
+  (Terminal EV/Revenue approach, 3-year horizon)
+
+    Scenario     3yr Rev   EV Mult     2028 EV    Target    Upside
+      Bull 🐂  $ 986.34B       10x  $9863.41B  $1283.13  +311.6%
+      Base 📊  $ 854.04B        7x  $5978.26B  $741.16  +137.7%
+      Bear 🐻  $ 660.77B        4x  $2643.09B  $316.70    +1.6%
+
+── Quarterly Revenue & Gross Profit Trend ──
+
+       Quarter     Revenue   GrossProfit     GM%        OpCF
+    2025-12-31  $113829.0M    $ 68062.0M   59.8%  $+52402.0M
+    2025-09-30  $102346.0M    $ 60977.0M   59.6%  $+48414.0M
+    2025-06-30  $96428.0M    $ 57389.0M   59.5%  $+27747.0M
+    2025-03-31  $90234.0M    $ 53873.0M   59.7%  $+36150.0M
+    2024-12-31  $96469.0M    $ 55856.0M   57.9%  $+39113.0M
+    2024-09-30  $    nanM    $     nanM    nan%       N/A
+    2024-06-30  $    nanM    $     nanM    nan%       N/A
+

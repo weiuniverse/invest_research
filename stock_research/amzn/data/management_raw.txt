@@ -1,0 +1,128 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — AMZN
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                    Name                 Position URL                        Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date
+0  ALEXANDER KEITH BRIAN                 Director                                               Sale              2026-02-12                   6270           2026-02-12
+1       GARMAN MATTHEW S                  Officer                                               Sale              2026-02-23                  10292           2026-02-23
+2       GORELICK JAMIE S                 Director      Conversion of Exercise of derivative security              2026-02-13                  50751           2026-02-13
+3   HERRINGTON DOUGLAS J                  Officer                                               Sale              2026-02-23                 528960           2026-02-23
+4  HUTTENLOCHER DANIEL P                 Director                                               Sale              2025-11-20                  26148           2025-11-20
+5        JASSY ANDREW R.  Chief Executive Officer                                               Sale              2026-02-23                2313540           2026-02-23
+6      OLSAVSKY BRIAN T.  Chief Financial Officer      Conversion of Exercise of derivative security              2026-02-20                  86097           2026-02-20
+7     REYNOLDS SHELLEY L                  Officer                                               Sale              2026-02-23                 122436           2026-02-23
+8       WEEKS WENDELL P.                 Director      Conversion of Exercise of derivative security              2026-02-13                  46216           2026-02-13
+9      ZAPOLSKY DAVID A.                  Officer                                               Sale              2026-02-24                  41190           2026-02-24
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m       Shares  Trans
+0                      Purchases    1780165.0     26
+1                          Sales     186520.0     21
+2    Net Shares Purchased (Sold)    1593645.0     47
+3      Total Insider Shares Held  995234432.0   <NA>
+4  % Net Shares Purchased (Sold)        0.002   <NA>
+5                   % Buy Shares        0.002   <NA>
+6                  % Sell Shares          0.0   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-02-24 0  ZAPOLSKY DAVID A.               Officer                       SELL ⬇️             17,749  $   3,645,614
+  2026-02-23 0  JASSY ANDREW R.                 Chief Executive Officer       SELL ⬇️             19,872  $   4,077,378
+  2026-02-23 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              6,835  $   1,406,785
+  2026-02-23 0  GARMAN MATTHEW S                Officer                       SELL ⬇️             17,751  $   3,642,842
+  2026-02-23 0  REYNOLDS SHELLEY L              Officer                       SELL ⬇️              2,695  $     554,892
+  2026-02-20 0  ZAPOLSKY DAVID A.               Officer                                           17,749           N/A
+  2026-02-20 0  OLSAVSKY BRIAN T.               Chief Financial Officer                           17,749           N/A
+  2026-02-20 0  HERRINGTON DOUGLAS J            Officer                                           17,087           N/A
+  2026-02-20 0  GARMAN MATTHEW S                Officer                                           20,883           N/A
+  2026-02-20 0  JASSY ANDREW R.                 Chief Executive Officer                           49,680           N/A
+  2026-02-20 0  REYNOLDS SHELLEY L              Officer                                            2,695           N/A
+  2026-02-17 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              4,784  $     948,990
+  2026-02-13 0  HERRINGTON DOUGLAS J            Officer                                           11,959           N/A
+  2026-02-13 0  GORELICK JAMIE S                Director                                           2,677           N/A
+  2026-02-13 0  WEEKS WENDELL P.                Director                                           1,816           N/A
+  2026-02-12 0  ALEXANDER KEITH BRIAN           Director                      SELL ⬇️                900  $     183,492
+  2026-02-11 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              1,000  $     208,000
+  2025-12-01 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              2,500  $     583,050
+  2025-11-24 0  ZAPOLSKY DAVID A.               Officer                       SELL ⬇️             20,670  $   4,559,466
+  2025-11-21 0  ZAPOLSKY DAVID A.               Officer                                           17,750           N/A
+  2025-11-21 0  OLSAVSKY BRIAN T.               Chief Financial Officer                           17,750           N/A
+  2025-11-21 0  HERRINGTON DOUGLAS J            Officer                                           17,087           N/A
+  2025-11-21 0  GARMAN MATTHEW S                Officer                                           20,903           N/A
+  2025-11-21 0  JASSY ANDREW R.                 Chief Executive Officer                           49,680           N/A
+  2025-11-21 0  REYNOLDS SHELLEY L              Officer                                            2,695           N/A
+  2025-11-21 0  JASSY ANDREW R.                 Chief Executive Officer       SELL ⬇️             19,872  $   4,310,952
+  2025-11-21 0  GARMAN MATTHEW S                Officer                       SELL ⬇️             17,768  $   3,853,946
+  2025-11-21 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              6,835  $   1,479,098
+  2025-11-21 0  REYNOLDS SHELLEY L              Officer                       SELL ⬇️              2,695  $     583,222
+  2025-11-20 0  HUTTENLOCHER DANIEL P           Director                      SELL ⬇️              1,237  $     280,317
+  2025-11-17 0  ALEXANDER KEITH BRIAN           Director                      SELL ⬇️                900  $     209,700
+  2025-11-17 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              4,784  $   1,113,263
+  2025-11-14 0  BEZOS JEFFREY P                 Officer and Director          GIFT                42,610           N/A
+  2025-11-14 0  SMITH BRAD D                    Director                                           2,605           N/A
+  2025-11-14 0  HUTTENLOCHER DANIEL P           Director                                           2,473           N/A
+  2025-11-14 0  ALEXANDER KEITH BRIAN           Director                                           2,605           N/A
+  2025-11-14 0  HERRINGTON DOUGLAS J            Officer                                           11,959           N/A
+  2025-11-14 0  COOPER EDITH W.                 Director                                           2,042           N/A
+  2025-11-14 0  RUBINSTEIN JONATHAN J           Director                                           2,473           N/A
+  2025-11-14 0  STONESIFER PATRICIA Q           Director                                           2,473           N/A
+  2025-11-07 0  BEZOS JEFFREY P                 Officer and Director          GIFT             1,013,128           N/A
+  2025-11-07 0  GORELICK JAMIE S                Director                      GIFT                 7,944           N/A
+  2025-11-03 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️             24,500  $   6,139,260
+  2025-10-31 0  RUBINSTEIN JONATHAN J           Director                      SELL ⬇️              8,173  $   2,043,495
+  2025-10-01 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              2,500  $     542,750
+  2025-09-02 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              2,500  $     558,725
+  2025-08-28 0  BEZOS JEFFREY P                 Officer and Director          GIFT               421,693           N/A
+  2025-08-22 0  ZAPOLSKY DAVID A.               Officer                       SELL ⬇️             20,670  $   4,595,798
+  2025-08-21 0  ZAPOLSKY DAVID A.               Officer                                           17,750           N/A
+  2025-08-21 0  OLSAVSKY BRIAN T.               Chief Financial Officer                           17,750           N/A
+  2025-08-21 0  HERRINGTON DOUGLAS J            Officer                                           17,087           N/A
+  2025-08-21 0  GARMAN MATTHEW S                Officer                                           20,923           N/A
+  2025-08-21 0  JASSY ANDREW R.                 Chief Executive Officer                           49,680           N/A
+  2025-08-21 0  REYNOLDS SHELLEY L              Officer                                            2,715           N/A
+  2025-08-21 0  JASSY ANDREW R.                 Chief Executive Officer       SELL ⬇️             19,872  $   4,403,259
+  2025-08-21 0  OLSAVSKY BRIAN T.               Chief Financial Officer       SELL ⬇️             17,750  $   3,953,635
+  2025-08-21 0  GARMAN MATTHEW S                Officer                       SELL ⬇️             17,785  $   3,940,677
+  2025-08-21 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              6,835  $   1,514,783
+  2025-08-21 0  REYNOLDS SHELLEY L              Officer                       SELL ⬇️              2,715  $     601,755
+  2025-08-15 0  HERRINGTON DOUGLAS J            Officer                                           11,959           N/A
+  2025-08-15 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              4,784  $   1,111,410
+  2025-08-14 0  BEZOS JEFFREY P                 Officer and Director          GIFT               100,020           N/A
+  2025-08-08 0  HERRINGTON DOUGLAS J            Officer                       GIFT                 8,970           N/A
+  2025-08-01 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              2,500  $     542,500
+  2025-07-24 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️          4,154,098  $ 954,275,370
+  2025-07-22 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️          6,612,707  $1,509,959,637
+  2025-07-15 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️            733,195  $ 166,449,709
+  2025-07-14 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️          6,715,424  $1,512,356,060
+  2025-07-09 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️            485,205  $ 108,682,627
+  2025-07-07 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️          2,974,445  $ 665,864,143
+  2025-07-01 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              2,500  $     550,144
+  2025-06-30 0  BEZOS JEFFREY P                 Officer and Director          SELL ⬇️          3,324,926  $ 736,683,388
+  2025-06-03 0  BEZOS JEFFREY P                 Officer and Director          GIFT                24,410           N/A
+  2025-06-02 0  HERRINGTON DOUGLAS J            Officer                       SELL ⬇️              2,500  $     512,450
+  2025-05-22 0  ZAPOLSKY DAVID A.               Officer                       SELL ⬇️             20,670  $   4,175,442
+  2025-05-21 0  ZAPOLSKY DAVID A.               Officer                                           17,750           N/A
+  2025-05-21 0  OLSAVSKY BRIAN T.               Chief Financial Officer                           17,750           N/A
+  2025-05-21 0  HERRINGTON DOUGLAS J            Chief Executive Officer                           17,107           N/A
+  2025-05-21 0  GARMAN MATTHEW S                Chief Executive Officer                           20,923           N/A
+  2025-05-21 0  JASSY ANDREW R.                 Chief Executive Officer                           49,680           N/A
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  BEZOS JEFFREY P                        41,354,620  $9,031,214,518      11
+  HERRINGTON DOUGLAS J                      159,195  $  35,047,661      28
+  JASSY ANDREW R.                           121,056  $  25,538,288       6
+  ZAPOLSKY DAVID A.                         118,689  $  25,211,395       7
+  GARMAN MATTHEW S                          104,727  $  22,067,376       6
+  OLSAVSKY BRIAN T.                          64,720  $  13,755,858       4
+  RUBINSTEIN JONATHAN J                      26,843  $   6,043,864       5
+  REYNOLDS SHELLEY L                         23,424  $   5,005,195       6
+  ALEXANDER KEITH BRIAN                       3,700  $     780,605       4
+  HUTTENLOCHER DANIEL P                       2,474  $     526,554       2
+

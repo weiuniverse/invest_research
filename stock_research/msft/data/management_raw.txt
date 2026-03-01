@@ -1,0 +1,126 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — MSFT
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                 Name                 Position URL Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date
+0      ALTHOFF JUDSON                  Officer                        Sale              2025-12-02                 129349           2025-12-02
+1         COLEMAN AMY                  Officer          Stock Award(Grant)              2025-09-15                  45923           2025-09-15
+2    HOGAN KATHLEEN T                  Officer                  Stock Gift              2025-12-10                 151232           2025-12-10
+3           LIST TERI                 Director          Stock Award(Grant)              2026-01-30                   2947           2026-01-30
+4     MASON MARK A.L.                 Director          Stock Award(Grant)              2026-01-30                   1675           2026-01-30
+5       NADELLA SATYA  Chief Executive Officer                  Stock Gift              2025-11-10                 896595           2025-11-10
+6      NUMOTO TAKESHI                  Officer                        Sale              2025-12-04                  55781           2025-12-04
+7    SCHARF CHARLES W                 Director          Stock Award(Grant)              2026-01-30                  45417           2026-01-30
+8  SMITH BRADFORD LEE                President                  Stock Gift              2025-11-06                 451597           2025-11-06
+9     STANTON JOHN W.                 Director                    Purchase              2026-02-18                  87527           2026-02-18
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m      Shares  Trans
+0                      Purchases    630403.0     32
+1                          Sales    207147.0      5
+2    Net Shares Purchased (Sold)    423256.0     37
+3      Total Insider Shares Held  22945192.0   <NA>
+4  % Net Shares Purchased (Sold)       0.019   <NA>
+5                   % Buy Shares       0.028   <NA>
+6                  % Sell Shares       0.009   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-02-18 0  STANTON JOHN W.                 Director                      BUY ⬆️               5,000  $   1,986,750
+  2026-01-30 0  STANTON JOHN W.                 Director                      AWARD                  145           N/A
+  2026-01-30 0  LIST TERI                       Director                      AWARD                  145           N/A
+  2026-01-30 0  SCHARF CHARLES W                Director                      AWARD                  145           N/A
+  2026-01-30 0  MASON MARK A.L.                 Director                      AWARD                  145           N/A
+  2025-12-10 0  HOGAN KATHLEEN T                Officer                       GIFT                   150           N/A
+  2025-12-04 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              2,850  $   1,364,352
+  2025-12-04 0  SCHARF CHARLES W                Director                      AWARD                  130           N/A
+  2025-12-04 0  STANTON JOHN W.                 Director                      AWARD                  130           N/A
+  2025-12-04 0  LIST TERI                       Director                      AWARD                  130           N/A
+  2025-12-04 0  MASON MARK A.L.                 Director                      AWARD                  130           N/A
+  2025-12-02 0  ALTHOFF JUDSON                  Officer                       SELL ⬇️             12,750  $   6,266,829
+  2025-11-20 0  ALTHOFF JUDSON                  Officer                       GIFT                 3,463           N/A
+  2025-11-10 0  NADELLA SATYA                   Chief Executive Officer       GIFT                 3,977           N/A
+  2025-11-06 0  SMITH BRADFORD LEE              President                     GIFT                10,000           N/A
+  2025-11-03 0  SMITH BRADFORD LEE              President                     SELL ⬇️             38,500  $  19,967,707
+  2025-09-15 0  SMITH BRADFORD LEE              President                     AWARD               26,151           N/A
+  2025-09-15 0  COLEMAN AMY                     Officer                       AWARD                4,022           N/A
+  2025-09-15 0  COLEMAN AMY                     Officer                       AWARD                4,358           N/A
+  2025-09-15 0  ALTHOFF JUDSON                  Officer                       AWARD               26,151           N/A
+  2025-09-15 0  NUMOTO TAKESHI                  Officer                       AWARD               11,583           N/A
+  2025-09-15 0  HOOD AMY E                      Chief Financial Officer       AWARD               26,151           N/A
+  2025-09-15 0  HOGAN KATHLEEN T                Officer                       AWARD                6,513           N/A
+  2025-09-10 0  SCHARF CHARLES W                Director                      AWARD                  125           N/A
+  2025-09-10 0  STANTON JOHN W.                 Director                      AWARD                  125           N/A
+  2025-09-10 0  LIST TERI                       Director                      AWARD                  125           N/A
+  2025-09-10 0  MASON MARK A.L.                 Director                      AWARD                  125           N/A
+  2025-09-03 0  NADELLA SATYA                   Chief Executive Officer       SELL ⬇️            149,205  $  75,315,121
+  2025-09-02 0  NADELLA SATYA                   Chief Executive Officer       AWARD              308,870           N/A
+  2025-09-02 0  SMITH BRADFORD LEE              President                     AWARD               47,877           N/A
+  2025-09-02 0  ALTHOFF JUDSON                  Officer                       AWARD               45,220           N/A
+  2025-09-02 0  NUMOTO TAKESHI                  Officer                       AWARD               17,223           N/A
+  2025-09-02 0  HOOD AMY E                      Chief Financial Officer       AWARD               54,053           N/A
+  2025-09-02 0  HOGAN KATHLEEN T                Officer                       AWARD               20,386           N/A
+  2025-08-29 0  JOLLA ALICE L                   Officer                       AWARD                3,813           N/A
+  2025-08-12 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              4,850  $   2,557,506
+  2025-08-11 0  SMITH BRADFORD LEE              President                     GIFT                20,000           N/A
+  2025-06-10 0  SCHARF CHARLES W                Director                      AWARD                  132           N/A
+  2025-06-10 0  STANTON JOHN W.                 Director                      AWARD                  132           N/A
+  2025-06-10 0  MASON MARK A.L.                 Director                      AWARD                  132           N/A
+  2025-06-10 0  LIST-STOLL TERI L.              Director                      AWARD                  132           N/A
+  2025-06-03 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              3,000  $   1,389,000
+  2025-05-30 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              1,000  $     460,008
+  2025-05-21 0  HOGAN KATHLEEN T                Officer                       SELL ⬇️             21,500  $   9,756,152
+  2025-05-19 0  ALTHOFF JUDSON                  Officer                       SELL ⬇️             16,000  $   7,330,817
+  2025-05-15 0  COLEMAN AMY                     Officer                       SELL ⬇️             13,242  $   5,985,886
+  2025-05-05 0  SMITH BRADFORD LEE              President                     SELL ⬇️              3,842  $   1,684,498
+  2025-05-05 0  SMITH BRADFORD LEE              President                     SELL ⬇️             81,000  $  35,302,945
+  2025-04-23 0  SMITH BRADFORD LEE              President                     BUY ⬆️               3,842  $   1,450,221
+  2025-04-15 0  COLEMAN AMY                     Officer                       AWARD               10,370           N/A
+  2025-01-31 0  SCHARF CHARLES W                Director                      AWARD                  151           N/A
+  2025-01-31 0  STANTON JOHN W.                 Director                      AWARD                  151           N/A
+  2025-01-31 0  MASON MARK A.L.                 Director                      AWARD                  151           N/A
+  2025-01-31 0  LIST-STOLL TERI L.              Director                      AWARD                  151           N/A
+  2024-12-09 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              2,500  $   1,118,530
+  2024-12-09 0  SCHARF CHARLES W                Director                      AWARD                  132           N/A
+  2024-12-09 0  STANTON JOHN W.                 Director                      AWARD                  132           N/A
+  2024-12-09 0  LIST TERI                       Director                      AWARD                  132           N/A
+  2024-12-09 0  MASON MARK A.L.                 Director                      AWARD                  132           N/A
+  2024-12-04 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              2,000  $     874,634
+  2024-12-02 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              3,500  $   1,500,662
+  2024-11-22 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              1,000  $     414,720
+  2024-11-22 0  ALTHOFF JUDSON                  Officer                       SELL ⬇️             25,000  $  10,425,000
+  2024-11-13 0  NADELLA SATYA                   Chief Executive Officer       GIFT                 4,719           N/A
+  2024-11-12 0  YOUNG CHRISTOPHER DAVID         Officer                       SELL ⬇️              7,200  $   3,050,340
+  2024-09-16 0  SMITH BRADFORD LEE              President                     AWARD               23,374           N/A
+  2024-09-16 0  ALTHOFF JUDSON                  Officer                       AWARD               23,374           N/A
+  2024-09-16 0  NUMOTO TAKESHI                  Officer                       AWARD                8,511           N/A
+  2024-09-16 0  HOOD AMY E                      Chief Financial Officer       AWARD               23,374           N/A
+  2024-09-16 0  HOGAN KATHLEEN T                Officer                       AWARD                7,912           N/A
+  2024-09-16 0  YOUNG CHRISTOPHER DAVID         Officer                       AWARD                8,990           N/A
+  2024-09-10 0  NUMOTO TAKESHI                  Officer                       SELL ⬇️              2,500  $   1,027,608
+  2024-09-10 0  HOGAN KATHLEEN T                Officer                       SELL ⬇️             17,377  $   7,156,892
+  2024-09-10 0  SMITH BRADFORD LEE              President                     GIFT                12,500           N/A
+  2024-09-09 0  SMITH BRADFORD LEE              President                     SELL ⬇️             40,000  $  16,103,553
+  2024-09-06 0  SCHARF CHARLES W                Director                      AWARD                  146           N/A
+  2024-09-06 0  STANTON JOHN W.                 Director                      AWARD                  146           N/A
+  2024-09-06 0  MASON MARK A.L.                 Director                      AWARD                  146           N/A
+  2024-09-06 0  LIST-STOLL TERI L.              Director                      AWARD                  146           N/A
+  2024-09-05 0  HOOD AMY E                      Chief Financial Officer       SELL ⬇️             38,000  $  15,600,794
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  NADELLA SATYA                             241,956  $ 113,342,243       3
+  SMITH BRADFORD LEE                        163,342  $  73,058,703       4
+  ALTHOFF JUDSON                             88,750  $  38,701,086       5
+  HOGAN KATHLEEN T                           60,832  $  25,782,120       3
+  HOOD AMY E                                 38,000  $  15,600,794       1
+  NUMOTO TAKESHI                             23,766  $  10,942,555      10
+  COLEMAN AMY                                13,242  $   5,985,886       1
+  YOUNG CHRISTOPHER DAVID                     7,200  $   3,050,340       1
+

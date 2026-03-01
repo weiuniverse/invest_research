@@ -1,0 +1,126 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — TSLA
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                         Name                 Position URL                        Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date  Shares Owned Indirectly  Position Indirect Date
+0            BAGLINO ANDREW D                  Officer      Conversion of Exercise of derivative security              2024-04-01                31230.0           2024-04-01                      NaN                     NaN
+1             DENHOLM ROBYN M                 Director      Conversion of Exercise of derivative security              2025-05-06                85000.0           2025-05-06                      NaN                     NaN
+2      EHRENPREIS IRA MATTHEW                 Director      Conversion of Exercise of derivative security              2025-05-27               855394.0           2025-05-27                      NaN                     NaN
+3               GEBBIA JOSEPH                 Director                                           Purchase              2025-04-24                    NaN                  NaT                   4111.0            1.745453e+09
+4        MURDOCH JAMES RUPERT                 Director                                               Sale              2026-01-02                    NaN                  NaT                 734306.0            1.767312e+09
+5             MUSK ELON REEVE  Chief Executive Officer                                         Stock Gift              2025-12-30                    NaN                  NaT              932896000.0            1.767053e+09
+6               MUSK KIMBAL J                 Director                                         Stock Gift              2025-12-09              1376370.0           2025-12-09                      NaN                     NaN
+7              TANEJA VAIBHAV  Chief Financial Officer                                               Sale              2025-12-08               124757.0           2025-12-08                      NaN                     NaN
+8  WILSON - THOMPSON KATHLEEN                 Director      Conversion of Exercise of derivative security              2025-01-06                 5400.0           2025-01-06                      NaN                     NaN
+9                ZHU XIAOTONG                  Officer                                               Sale              2025-09-11                    NaN                  NaT                  47599.0            1.757549e+09
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m       Shares  Trans
+0                      Purchases    2822534.0      6
+1                          Sales     202062.0      6
+2    Net Shares Purchased (Sold)    2620472.0     12
+3      Total Insider Shares Held  420047232.0   <NA>
+4  % Net Shares Purchased (Sold)        0.006   <NA>
+5                   % Buy Shares        0.007   <NA>
+6                  % Sell Shares          0.0   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-01-02 0  MURDOCH JAMES RUPERT            Director                      SELL ⬇️             60,000  $  26,723,781
+  2025-12-30 0  MUSK ELON REEVE                 Chief Executive Officer       GIFT               210,699           N/A
+  2025-12-09 0  MUSK KIMBAL J                   Director                      GIFT                15,242           N/A
+  2025-12-09 0  MUSK KIMBAL J                   Director                      SELL ⬇️             56,820  $  25,606,501
+  2025-12-08 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              2,637  $   1,170,635
+  2025-12-05 0  TANEJA VAIBHAV                  Chief Financial Officer                            6,538           N/A
+  2025-11-10 0  MUSK KIMBAL J                   Director                      GIFT                14,785           N/A
+  2025-09-15 0  MURDOCH JAMES RUPERT            Director                      SELL ⬇️             60,000  $  25,360,800
+  2025-09-12 0  MUSK ELON REEVE                 Chief Executive Officer       BUY ⬆️           2,568,732  $ 999,959,042
+  2025-09-11 0  ZHU XIAOTONG                    Officer                       SELL ⬇️             20,000  $   7,275,100
+  2025-09-08 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              2,605  $     918,137
+  2025-09-05 0  TANEJA VAIBHAV                  Chief Financial Officer                            6,538           N/A
+  2025-08-26 0  MURDOCH JAMES RUPERT            Director                      SELL ⬇️            120,000  $  42,034,320
+  2025-07-11 0  MURDOCH JAMES RUPERT            Director                      EXERCISE            90,000  $   1,572,300
+  2025-07-08 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             6,000  $     109,320
+  2025-07-08 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              6,000  $   1,771,545
+  2025-06-12 0  ZHU XIAOTONG                    Officer                       EXERCISE            15,000  $     308,550
+  2025-06-12 0  ZHU XIAOTONG                    Officer                       SELL ⬇️             15,000  $   4,857,105
+  2025-06-09 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              2,564  $     732,573
+  2025-06-05 0  TANEJA VAIBHAV                  Chief Financial Officer                            6,538           N/A
+  2025-06-03 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             7,000  $     127,540
+  2025-06-03 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              7,000  $   2,396,092
+  2025-05-27 0  MUSK KIMBAL J                   Director                      EXERCISE            91,588  $   2,264,971
+  2025-05-27 0  EHRENPREIS IRA MATTHEW          Director                      EXERCISE           761,961  $  18,170,096
+  2025-05-27 0  EHRENPREIS IRA MATTHEW          Director                      SELL ⬇️            477,572  $ 170,636,358
+  2025-05-27 0  MUSK KIMBAL J                   Director                      SELL ⬇️             91,588  $  32,732,230
+  2025-05-16 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             3,000  $      54,660
+  2025-05-16 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              3,000  $   1,050,336
+  2025-05-09 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             4,000  $      72,880
+  2025-05-09 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              4,000  $   1,200,000
+  2025-05-06 0  DENHOLM ROBYN M                 Director                      EXERCISE           112,395  $   2,779,528
+  2025-05-06 0  DENHOLM ROBYN M                 Director                      SELL ⬇️            112,395  $  30,809,625
+  2025-05-01 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             4,000  $      72,880
+  2025-05-01 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              4,000  $   1,137,599
+  2025-04-29 0  DENHOLM ROBYN M                 Director                      EXERCISE           112,390  $   2,779,405
+  2025-04-29 0  DENHOLM ROBYN M                 Director                      SELL ⬇️            112,390  $  32,096,717
+  2025-04-24 0  GEBBIA JOSEPH                   Director                      BUY ⬆️               4,000  $   1,025,232
+  2025-04-07 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             4,000  $      72,880
+  2025-04-07 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              4,000  $   1,000,000
+  2025-03-10 0  MURDOCH JAMES RUPERT            Director                      EXERCISE           531,787  $  12,992,693
+  2025-03-10 0  MURDOCH JAMES RUPERT            Director                      SELL ⬇️             54,776  $  13,189,403
+  2025-03-06 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              2,672  $     718,111
+  2025-03-05 0  TANEJA VAIBHAV                  Chief Financial Officer                            6,538           N/A
+  2025-03-03 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             6,000  $     109,320
+  2025-03-03 0  DENHOLM ROBYN M                 Director                      EXERCISE           112,390  $   2,779,405
+  2025-03-03 0  DENHOLM ROBYN M                 Director                      SELL ⬇️            112,390  $  33,672,976
+  2025-03-03 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              6,000  $   1,776,112
+  2025-02-06 0  MUSK KIMBAL J                   Director                      SELL ⬇️             75,000  $  27,590,619
+  2025-02-03 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             7,000  $     127,540
+  2025-02-03 0  DENHOLM ROBYN M                 Director                      EXERCISE           112,390  $   2,779,405
+  2025-02-03 0  DENHOLM ROBYN M                 Director                      SELL ⬇️            112,390  $  43,162,564
+  2025-02-03 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              7,000  $   2,681,789
+  2025-01-06 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             7,000  $     127,540
+  2025-01-06 0  WILSON - THOMPSON KATHLEEN      Director                      EXERCISE           100,000  $   1,499,000
+  2025-01-06 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              7,000  $   2,894,918
+  2025-01-06 0  WILSON - THOMPSON KATHLEEN      Director                      SELL ⬇️            100,000  $  41,162,799
+  2024-12-30 0  MUSK ELON REEVE                 Chief Executive Officer       GIFT               268,000           N/A
+  2024-12-11 0  MUSK KIMBAL J                   Director                      GIFT                25,000           N/A
+  2024-12-06 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              2,605  $     975,015
+  2024-12-05 0  TANEJA VAIBHAV                  Chief Financial Officer                            6,538           N/A
+  2024-12-04 0  WILSON - THOMPSON KATHLEEN      Director                      EXERCISE           100,000  $   1,499,000
+  2024-12-04 0  WILSON - THOMPSON KATHLEEN      Director                      SELL ⬇️            100,000  $  35,253,875
+  2024-12-02 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             7,000  $     127,540
+  2024-12-02 0  DENHOLM ROBYN M                 Director                      EXERCISE           112,390  $   2,779,405
+  2024-12-02 0  DENHOLM ROBYN M                 Director                      SELL ⬇️            112,390  $  39,793,301
+  2024-12-02 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              7,000  $   2,481,039
+  2024-11-15 0  DENHOLM ROBYN M                 Director                      EXERCISE           112,390  $   2,779,405
+  2024-11-15 0  DENHOLM ROBYN M                 Director                      SELL ⬇️            112,390  $  35,339,810
+  2024-11-11 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE            12,000  $     218,640
+  2024-11-11 0  WILSON - THOMPSON KATHLEEN      Director                      EXERCISE           100,000  $   1,504,664
+  2024-11-11 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️             12,000  $   3,802,956
+  2024-11-11 0  WILSON - THOMPSON KATHLEEN      Director                      SELL ⬇️            100,000  $  34,602,454
+  2024-11-01 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             4,000  $      72,880
+  2024-11-01 0  MUSK KIMBAL J                   Director                      EXERCISE            15,000  $     370,950
+  2024-11-01 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              4,000  $   1,007,040
+  2024-11-01 0  MUSK KIMBAL J                   Director                      SELL ⬇️             60,500  $  15,138,945
+  2024-10-24 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             4,000  $      72,880
+  2024-10-24 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              4,000  $   1,000,000
+  2024-09-23 0  TANEJA VAIBHAV                  Chief Financial Officer       EXERCISE             8,000  $     145,760
+  2024-09-23 0  TANEJA VAIBHAV                  Chief Financial Officer       SELL ⬇️              8,000  $   2,000,000
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  DENHOLM ROBYN M                           928,119  $ 263,234,554       9
+  EHRENPREIS IRA MATTHEW                    477,572  $ 170,636,358       1
+  WILSON - THOMPSON KATHLEEN                300,000  $ 111,019,128       3
+  MURDOCH JAMES RUPERT                      294,776  $ 107,308,304       4
+  MUSK KIMBAL J                             283,908  $ 101,068,295       4
+  TANEJA VAIBHAV                             96,083  $  30,713,897      19
+  ZHU XIAOTONG                               36,633  $  12,432,939       5
+  BAGLINO ANDREW D                           10,500  $   1,850,100       1
+

@@ -1,0 +1,121 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — AAPL
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                Name                 Position URL                        Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date
+0  ADAMS KATHERINE L          General Counsel                                         Stock Gift              2025-11-12                 175408           2025-11-12
+1     AUSTIN WANDA M                 Director      Conversion of Exercise of derivative security              2026-01-30                   2843           2026-01-30
+2        GORSKY ALEX                 Director      Conversion of Exercise of derivative security              2026-01-30                   6794           2026-01-30
+3        JUNG ANDREA                 Director      Conversion of Exercise of derivative security              2026-01-30                  77664           2026-01-30
+4  KONDO CHRISTOPHER                  Officer                                               Sale              2025-11-07                  15098           2025-11-07
+5  LEVINSON ARTHUR D                 Director                                         Stock Gift              2026-02-26                4125580           2026-02-26
+6   LOZANO MONICA C.                 Director      Conversion of Exercise of derivative security              2026-01-30                   9862           2026-01-30
+7       PAREKH KEVAN  Chief Financial Officer                                               Sale              2025-10-16                   8765           2025-10-16
+8     SUGAR RONALD D                 Director      Conversion of Exercise of derivative security              2026-01-30                 110566           2026-01-30
+9     WAGNER SUSAN L                 Director      Conversion of Exercise of derivative security              2026-01-30                  69788           2026-01-30
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m       Shares  Trans
+0                      Purchases     591749.0     15
+1                          Sales     228052.0      5
+2    Net Shares Purchased (Sold)     363697.0     20
+3      Total Insider Shares Held  270132992.0   <NA>
+4  % Net Shares Purchased (Sold)        0.001   <NA>
+5                   % Buy Shares        0.002   <NA>
+6                  % Sell Shares          0.0   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-02-26 0  LEVINSON ARTHUR D               Director                      GIFT                 1,113           N/A
+  2026-01-30 0  WAGNER SUSAN L                  Director                                           1,255           N/A
+  2026-01-30 0  LEVINSON ARTHUR D               Director                                           1,113           N/A
+  2026-01-30 0  SUGAR RONALD D                  Director                                           1,255           N/A
+  2026-01-30 0  JUNG ANDREA                     Director                                           1,255           N/A
+  2026-01-30 0  GORSKY ALEX                     Director                                           1,255           N/A
+  2026-01-30 0  LOZANO MONICA C.                Director                                           1,255           N/A
+  2026-01-30 0  AUSTIN WANDA M                  Director                                           1,255           N/A
+  2025-11-12 0  ADAMS KATHERINE L               General Counsel               GIFT                 3,750           N/A
+  2025-11-07 0  KONDO CHRISTOPHER               Officer                       SELL ⬇️              3,752  $   1,017,655
+  2025-10-16 0  PAREKH KEVAN                    Chief Financial Officer       SELL ⬇️              4,199  $   1,038,787
+  2025-10-15 0  PAREKH KEVAN                    Chief Financial Officer                           16,457           N/A
+  2025-10-15 0  KONDO CHRISTOPHER               Officer                                            7,371           N/A
+  2025-10-02 0  O'BRIEN DEIRDRE                 Officer                       SELL ⬇️             43,013  $  11,071,078
+  2025-10-02 0  COOK TIMOTHY D                  Chief Executive Officer       SELL ⬇️            129,963  $  33,375,723
+  2025-10-02 0  ADAMS KATHERINE L               General Counsel               SELL ⬇️             47,125  $  12,101,154
+  2025-10-01 0  COOK TIMOTHY D                  Chief Executive Officer                          277,206           N/A
+  2025-10-01 0  ADAMS KATHERINE L               General Counsel                                   92,403           N/A
+  2025-10-01 0  O'BRIEN DEIRDRE                 Officer                                           92,403           N/A
+  2025-10-01 0  KHAN SABIH                      Chief Operating Officer                           92,403           N/A
+  2025-08-28 0  LEVINSON ARTHUR D               Director                      SELL ⬇️             90,000  $  20,886,300
+  2025-08-25 0  KONDO CHRISTOPHER               Officer                       GIFT                   435           N/A
+  2025-08-08 0  O'BRIEN DEIRDRE                 Officer                       SELL ⬇️             34,821  $   7,772,047
+  2025-05-12 0  KONDO CHRISTOPHER               Officer                       SELL ⬇️              4,486  $     933,955
+  2025-04-23 0  PAREKH KEVAN                    Chief Financial Officer       SELL ⬇️              4,570  $     941,420
+  2025-04-15 0  PAREKH KEVAN                    Chief Financial Officer                           16,458           N/A
+  2025-04-15 0  KONDO CHRISTOPHER               Officer                                            7,373           N/A
+  2025-04-02 0  COOK TIMOTHY D                  Chief Executive Officer       SELL ⬇️            108,136  $  24,184,658
+  2025-04-02 0  WILLIAMS JEFFREY E              Chief Operating Officer       SELL ⬇️             35,493  $   7,950,691
+  2025-04-02 0  ADAMS KATHERINE L               General Counsel               SELL ⬇️             38,822  $   8,683,252
+  2025-04-01 0  COOK TIMOTHY D                  Chief Executive Officer                          218,568           N/A
+  2025-04-01 0  WILLIAMS JEFFREY E              Chief Operating Officer                           74,535           N/A
+  2025-04-01 0  ADAMS KATHERINE L               General Counsel                                   74,535           N/A
+  2025-04-01 0  O'BRIEN DEIRDRE                 Officer                                           74,535           N/A
+  2025-02-03 0  LEVINSON ARTHUR D               Director                      SELL ⬇️              1,516  $     343,147
+  2025-01-31 0  WAGNER SUSAN L                  Director                                           1,516           N/A
+  2025-01-31 0  LEVINSON ARTHUR D               Director                                           1,516           N/A
+  2025-01-31 0  SUGAR RONALD D                  Director                                           1,516           N/A
+  2025-01-31 0  JUNG ANDREA                     Director                                           1,516           N/A
+  2025-01-31 0  GORSKY ALEX                     Director                                           1,516           N/A
+  2025-01-31 0  LOZANO MONICA C.                Director                                           1,516           N/A
+  2025-01-31 0  AUSTIN WANDA M                  Director                                           1,516           N/A
+  2024-12-16 0  WILLIAMS JEFFREY E              Chief Operating Officer       SELL ⬇️            100,000  $  24,997,395
+  2024-11-19 0  LEVINSON ARTHUR D               Director                      SELL ⬇️            200,000  $  45,464,500
+  2024-11-18 0  KONDO CHRISTOPHER               Officer                       SELL ⬇️              4,130  $     945,233
+  2024-11-05 0  ADAMS KATHERINE L               General Counsel               GIFT                 8,000           N/A
+  2024-10-15 0  KONDO CHRISTOPHER               Officer                                            8,115           N/A
+  2024-10-04 0  MAESTRI LUCA                    Chief Financial Officer       SELL ⬇️             59,305  $  13,433,769
+  2024-10-02 0  O'BRIEN DEIRDRE                 Officer                       SELL ⬇️             61,019  $  13,843,382
+  2024-10-02 0  COOK TIMOTHY D                  Chief Executive Officer       SELL ⬇️            223,986  $  50,276,355
+  2024-10-02 0  WILLIAMS JEFFREY E              Chief Operating Officer       SELL ⬇️             59,730  $  13,550,148
+  2024-10-02 0  ADAMS KATHERINE L               General Counsel               SELL ⬇️             61,019  $  13,802,297
+  2024-10-01 0  COOK TIMOTHY D                  Chief Executive Officer                          477,301           N/A
+  2024-10-01 0  MAESTRI LUCA                    Chief Financial Officer                          127,282           N/A
+  2024-10-01 0  WILLIAMS JEFFREY E              Chief Operating Officer                          127,282           N/A
+  2024-10-01 0  ADAMS KATHERINE L               General Counsel                                  127,282           N/A
+  2024-10-01 0  O'BRIEN DEIRDRE                 Officer                                          127,282           N/A
+  2024-08-15 0  KONDO CHRISTOPHER               Officer                       SELL ⬇️              8,706  $   1,958,850
+  2024-08-09 0  KONDO CHRISTOPHER               Officer                       SELL ⬇️              5,178  $   1,121,037
+  2024-08-07 0  ADAMS KATHERINE L               General Counsel               GIFT                 4,500           N/A
+  2024-08-05 0  ADAMS KATHERINE L               General Counsel               SELL ⬇️            100,000  $  20,643,512
+  2024-05-30 0  LEVINSON ARTHUR D               Director                      SELL ⬇️             75,000  $  14,368,500
+  2024-05-15 0  KONDO CHRISTOPHER               Officer                       SELL ⬇️              4,999  $     951,785
+  2024-05-10 0  ADAMS KATHERINE L               General Counsel               GIFT                 1,850           N/A
+  2024-04-15 0  KONDO CHRISTOPHER               Officer                                            8,119           N/A
+  2024-04-11 0  MAESTRI LUCA                    Chief Financial Officer       SELL ⬇️             53,194  $   9,261,933
+  2024-04-11 0  WILLIAMS JEFFREY E              Chief Operating Officer       SELL ⬇️             59,162  $  10,188,880
+  2024-04-02 0  O'BRIEN DEIRDRE                 Officer                       SELL ⬇️             54,732  $   9,244,782
+  2024-04-02 0  COOK TIMOTHY D                  Chief Executive Officer       SELL ⬇️            196,410  $  33,258,614
+  2024-04-02 0  ADAMS KATHERINE L               General Counsel               SELL ⬇️             54,732  $   9,244,235
+  2024-04-01 0  COOK TIMOTHY D                  Chief Executive Officer                          196,410           N/A
+  2024-04-01 0  MAESTRI LUCA                    Chief Financial Officer                          113,309           N/A
+  2024-04-01 0  WILLIAMS JEFFREY E              Chief Operating Officer                          113,309           N/A
+  2024-04-01 0  ADAMS KATHERINE L               General Counsel                                  113,309           N/A
+  2024-04-01 0  O'BRIEN DEIRDRE                 Officer                                          113,309           N/A
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  COOK TIMOTHY D                            658,495  $ 141,095,350       4
+  LEVINSON ARTHUR D                         366,516  $  81,062,447       4
+  ADAMS KATHERINE L                         301,698  $  64,474,450       5
+  WILLIAMS JEFFREY E                        254,385  $  56,687,114       4
+  O'BRIEN DEIRDRE                           193,585  $  41,931,289       4
+  MAESTRI LUCA                              112,499  $  22,695,702       2
+  KONDO CHRISTOPHER                          31,251  $   6,928,515       6
+  PAREKH KEVAN                                8,769  $   1,980,207       2
+

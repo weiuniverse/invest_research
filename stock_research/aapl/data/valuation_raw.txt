@@ -1,0 +1,45 @@
+
+======================================================================
+  VALUATION ANALYSIS — AAPL
+======================================================================
+
+── Current Snapshot ──
+  Price:          $264.18
+  Market Cap:     $3878.46B
+  Net Debt:       $23.60B
+  EV:             $3902.07B
+  LTM Revenue:    $435.62B
+  LTM Gross Margin: 47.3%
+  EV/LTM Revenue: 8.96x
+  LTM Rev Growth: 15.7%
+
+── Implied Price at EV/NTM Revenue Multiples ──
+  NTM Revenue Estimate: $465.18B
+
+  Multiple    Implied EV   Implied Price  vs Current
+        4x  $  1860.73B    $    125.14       -52.6%
+        5x  $  2325.91B    $    156.82       -40.6%
+        6x  $  2791.09B    $    188.51       -28.6%
+        7x  $  3256.27B    $    220.19       -16.7%
+        8x  $  3721.46B    $    251.88        -4.7% ←
+       10x  $  4651.82B    $    315.25       +19.3%
+       12x  $  5582.18B    $    378.62       +43.3%
+       15x  $  6977.73B    $    473.68       +79.3%
+
+── 3-Year Price Target Scenarios ──
+  (Terminal EV/Revenue approach, 3-year horizon)
+
+    Scenario     3yr Rev   EV Mult     2028 EV    Target    Upside
+      Bull 🐂  $ 975.56B       10x  $9755.57B  $497.64   +88.4%
+      Base 📊  $ 844.70B        7x  $5912.90B  $285.07    +7.9%
+      Bear 🐻  $ 653.55B        4x  $2614.19B  $118.58   -55.1%
+
+── Quarterly Revenue & Gross Profit Trend ──
+
+       Quarter     Revenue   GrossProfit     GM%        OpCF
+    2025-12-31  $143756.0M    $ 69231.0M   48.2%  $+53925.0M
+    2025-09-30  $102466.0M    $ 48341.0M   47.2%  $+29728.0M
+    2025-06-30  $94036.0M    $ 43718.0M   46.5%  $+27867.0M
+    2025-03-31  $95359.0M    $ 44867.0M   47.1%  $+23952.0M
+    2024-12-31  $124300.0M    $ 58275.0M   46.9%  $+29935.0M
+

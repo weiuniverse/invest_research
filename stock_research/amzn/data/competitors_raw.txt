@@ -1,0 +1,11 @@
+
+======================================================================
+  Comparable Company Analysis — Target: AMZN
+======================================================================
+
+Ticker               Company  MktCap($B)  Rev($M) RevGrowth% GrossMargin% OpMargin% NetMargin%   P/S  EV/Rev  EV/EBITDA
+  AMZN      Amazon.com, Inc.     2254.33 716924.0      13.6%        50.3%     10.5%      10.8%  3.14    3.22      15.85
+  MSFT Microsoft Corporation     2918.99 305453.0      16.7%        68.6%     47.1%      39.0%  9.56    9.66      16.83
+   WMT          Walmart Inc.     1020.13 713163.0       5.6%        24.9%      4.6%       3.1%  1.43    1.52      24.51
+ GOOGL         Alphabet Inc.     3771.36 402836.0      18.0%        59.7%     31.6%      32.8%  9.36    9.21      24.71
+  SHOP          Shopify Inc.      157.56  11556.0      30.6%        48.1%     20.3%      10.7% 13.63   13.13      78.69

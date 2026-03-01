@@ -1,0 +1,127 @@
+
+======================================================================
+  MANAGEMENT & INSIDER ANALYSIS — META
+======================================================================
+
+── INSIDER ROSTER (Current Holdings) ──
+                  Name                  Position URL                        Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date  Shares Owned Indirectly  Position Indirect Date  positionSummary  positionSummaryDate
+0       ANDERSON AARON                   Officer                                         Stock Gift              2026-02-18                 7046.0           2026-02-18                      NaN                     NaN              NaN                  NaN
+1  ARNOLD JOHN DOUGLAS                  Director      Conversion of Exercise of derivative security              2026-02-13                 2395.0           2026-02-13                      NaN                     NaN              NaN                  NaN
+2      BOSWORTH ANDREW  Chief Technology Officer                                               Sale              2026-02-18                69170.0           2026-02-18                      NaN                     NaN              NaN                  NaN
+3     COLLISON PATRICK                  Director      Conversion of Exercise of derivative security              2026-02-13                  360.0           2026-02-13                      NaN                     NaN              NaN                  NaN
+4     KIMMITT ROBERT M                  Director                                               Sale              2026-02-17                 5007.0           2026-02-17                      NaN                     NaN              NaN                  NaN
+5          LI SUSAN J.   Chief Financial Officer                                               Sale              2026-02-24                    NaN                  NaT                  69757.0            1.771891e+09              NaN                  NaN
+6        OLIVAN JAVIER   Chief Operating Officer                                               Sale              2026-02-23                    NaN                  NaT                      NaN                     NaN         126517.0         1.771805e+09
+7        POWELL DINA H                 President      Conversion of Exercise of derivative security              2026-02-13                 1361.0           2026-02-13                      NaN                     NaN              NaN                  NaN
+8    SONGHURST CHARLES                  Director      Conversion of Exercise of derivative security              2026-02-13                  663.0           2026-02-13                      NaN                     NaN              NaN                  NaN
+9           WHITE DANA                  Director      Conversion of Exercise of derivative security              2026-02-13                  685.0           2026-02-13                      NaN                     NaN              NaN                  NaN
+
+── INSIDER PURCHASES SUMMARY (Last 6 Months) ──
+       Insider Purchases Last 6m   Shares  Trans
+0                      Purchases        0      0
+1                          Sales     <NA>      0
+2    Net Shares Purchased (Sold)        0      0
+3      Total Insider Shares Held  6678026   <NA>
+4  % Net Shares Purchased (Sold)     <NA>   <NA>
+5                   % Buy Shares     <NA>   <NA>
+6                  % Sell Shares     <NA>   <NA>
+
+── INSIDER TRANSACTIONS (Form 4 — Recent 80) ──
+
+          Date  Insider                         Position                      Type                Shares           Value
+  --------------------------------------------------------------------------------------------------------------
+  2026-02-24 0  LI SUSAN J.                     Chief Financial Officer       SELL ⬇️             55,702  $  35,293,175
+  2026-02-23 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️              1,555  $   1,014,917
+  2026-02-20 0  LI SUSAN J.                     Chief Financial Officer       SELL ⬇️             18,789  $  12,212,850
+  2026-02-18 0  ANDERSON AARON                  Officer                       GIFT                   167           N/A
+  2026-02-18 0  BOSWORTH ANDREW                 Chief Technology Officer      SELL ⬇️              8,089  $   5,106,082
+  2026-02-17 0  KIMMITT ROBERT M                Director                      SELL ⬇️                580  $     370,724
+  2026-02-17 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️              3,262  $   2,086,457
+  2026-02-13 0  SONGHURST CHARLES               Director                                             110           N/A
+  2026-02-13 0  WHITE DANA                      Director                                             110           N/A
+  2026-02-13 0  COLLISON PATRICK                Director                                             102           N/A
+  2026-02-13 0  LI SUSAN J.                     Chief Financial Officer                           36,367           N/A
+  2026-02-13 0  POWELL DINA H                   President                                          2,024           N/A
+  2026-02-13 0  ARNOLD JOHN DOUGLAS             Director                                             167           N/A
+  2026-02-13 0  BOSWORTH ANDREW                 Chief Technology Officer                          16,902           N/A
+  2026-02-13 0  XU TONY                         Director                                             189           N/A
+  2026-02-13 0  ANDERSON AARON                  Officer                                            2,114           N/A
+  2026-02-13 0  COX CHRISTOPHER K               Officer                                           16,903           N/A
+  2026-02-13 0  TAN HOCK E                      Director                                             167           N/A
+  2026-02-13 0  OLIVAN JAVIER                   Chief Operating Officer                           16,903           N/A
+  2026-02-13 0  ELKANN JOHN PHILIPP             Director                                             110           N/A
+  2026-02-13 0  LI SUSAN J.                     Chief Financial Officer       SELL ⬇️              6,418  $   4,106,044
+  2026-02-09 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     342,869
+  2026-02-02 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     369,448
+  2026-01-26 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     343,805
+  2026-01-20 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     314,517
+  2026-01-15 0  KIMMITT ROBERT M                Director                      SELL ⬇️                580  $     358,602
+  2026-01-12 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     337,601
+  2026-01-05 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     336,262
+  2025-12-30 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     341,860
+  2025-12-29 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     340,258
+  2025-12-23 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     342,218
+  2025-12-22 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     341,794
+  2025-12-16 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     333,836
+  2025-12-15 0  KIMMITT ROBERT M                Director                      SELL ⬇️                580  $     374,680
+  2025-12-15 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     333,982
+  2025-12-09 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     344,699
+  2025-12-08 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     346,199
+  2025-12-02 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     333,312
+  2025-12-01 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     330,379
+  2025-11-26 0  KIMMITT ROBERT M                Director                      GIFT                   600           N/A
+  2025-11-25 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     323,929
+  2025-11-24 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     309,445
+  2025-11-20 0  LI SUSAN J.                     Chief Financial Officer       GIFT                33,583           N/A
+  2025-11-19 0  NEWSTEAD JENNIFER               Officer                       GIFT                 2,859           N/A
+  2025-11-18 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     307,040
+  2025-11-18 0  BOSWORTH ANDREW                 Chief Technology Officer      SELL ⬇️             11,690  $   6,935,743
+  2025-11-18 0  ANDERSON AARON                  Officer                       SELL ⬇️                726  $     429,502
+  2025-11-17 0  KIMMITT ROBERT M                Director                      SELL ⬇️                600  $     365,610
+  2025-11-17 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️              3,127  $   1,903,077
+  2025-11-14 0  SONGHURST CHARLES               Director                                             109           N/A
+  2025-11-14 0  WHITE DANA                      Director                                             109           N/A
+  2025-11-14 0  COLLISON PATRICK                Director                                             103           N/A
+  2025-11-14 0  LI SUSAN J.                     Chief Financial Officer                           36,367           N/A
+  2025-11-14 0  POWELL DINA H                   Director                                             103           N/A
+  2025-11-14 0  ARNOLD JOHN DOUGLAS             Director                                             167           N/A
+  2025-11-14 0  NEWSTEAD JENNIFER               Officer                                           16,723           N/A
+  2025-11-14 0  BOSWORTH ANDREW                 Chief Technology Officer                          24,421           N/A
+  2025-11-14 0  XU TONY                         Director                                             189           N/A
+  2025-11-14 0  ANDERSON AARON                  Officer                                            2,114           N/A
+  2025-11-14 0  COX CHRISTOPHER K               Officer                                           16,900           N/A
+  2025-11-14 0  TAN HOCK E                      Director                                             167           N/A
+  2025-11-14 0  OLIVAN JAVIER                   Chief Operating Officer                           16,900           N/A
+  2025-11-14 0  ELKANN JOHN PHILIPP             Director                                             109           N/A
+  2025-11-14 0  LI SUSAN J.                     Chief Financial Officer       SELL ⬇️              6,875  $   4,190,038
+  2025-11-14 0  BOSWORTH ANDREW                 Chief Technology Officer      SELL ⬇️              5,063  $   3,085,696
+  2025-11-10 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                516  $     325,596
+  2025-11-10 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     326,227
+  2025-11-04 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     325,932
+  2025-11-03 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     339,152
+  2025-10-31 0  ZUCKERBERG MARK                 Chief Executive Officer       GIFT               639,347           N/A
+  2025-10-31 0  ZUCKERBERG MARK                 Chief Executive Officer                          242,340           N/A
+  2025-10-31 0  ALFORD PEGGY                    Director                      SELL ⬇️                601  $     405,314
+  2025-10-28 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     390,807
+  2025-10-27 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     387,528
+  2025-10-21 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     382,176
+  2025-10-20 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     372,912
+  2025-10-15 0  KIMMITT ROBERT M                Director                      SELL ⬇️                465  $     333,391
+  2025-10-14 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     367,374
+  2025-10-13 0  OLIVAN JAVIER                   Chief Operating Officer       SELL ⬇️                517  $     368,797
+  2025-10-07 0  NEWSTEAD JENNIFER               Officer                       SELL ⬇️                519  $     372,113
+
+── PER-PERSON SELL SUMMARY ──
+
+  Insider                                Total Sold     Total Value   #Txns
+  ------------------------------------------------------------------------
+  ZUCKERBERG MARK                           143,660  $ 110,598,327      10
+  LI SUSAN J.                               112,991  $  75,197,874       5
+  COX CHRISTOPHER K                          75,000  $  58,074,140       2
+  BOSWORTH ANDREW                            41,593  $  28,145,602       4
+  OLIVAN JAVIER                              26,583  $  18,260,708      34
+  NEWSTEAD JENNIFER                          12,968  $   9,129,759      25
+  KIMMITT ROBERT M                            4,200  $   2,856,172       8
+  ALFORD PEGGY                                1,119  $     799,408       2
+  ANDERSON AARON                                726  $     429,502       1
+

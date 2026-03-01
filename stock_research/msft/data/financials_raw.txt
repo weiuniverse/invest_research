@@ -1,0 +1,483 @@
+
+======================================================================
+  MSFT (Microsoft Corporation) — Financial Data
+======================================================================
+
+── BASIC INFO ──
+  longName: Microsoft Corporation
+  sector: Technology
+  industry: Software - Infrastructure
+  fullTimeEmployees: 228000
+  website: https://www.microsoft.com
+  currentPrice: 392.74
+  marketCap: 2918992052224
+  enterpriseValue: 2950157565952
+  trailingPE: 24.576971
+  forwardPE: 20.843594
+  priceToSalesTrailing12Months: 9.5562725
+  priceToBook: 7.464411
+  enterpriseToRevenue: 9.658
+  enterpriseToEbitda: 16.833
+  revenueGrowth: 0.167
+  grossMargins: 0.68586
+  operatingMargins: 0.47094002
+  profitMargins: 0.39044
+  totalRevenue: 305453006848
+  grossProfits: 209498996736
+  ebitda: 175258992640
+  totalDebt: 123278000128
+  totalCash: 89461997568
+  freeCashflow: 53640626176
+  operatingCashflow: 160506003456
+  shortRatio: 1.29
+  floatShares: 7414861914
+  sharesOutstanding: 7425629076
+  heldPercentInsiders: 0.0030899998
+  heldPercentInstitutions: 0.75859
+  52WeekHigh: N/A
+  52WeekLow: N/A
+  beta: 1.084
+
+── BUSINESS SUMMARY ──
+Microsoft Corporation develops and supports software, services, devices, and solutions worldwide. The Productivity and Business Processes segment offers Microsoft 365 commercial, enterprise mobility + security, windows commercial, power BI, exchange, sharepoint, Microsoft teams, security and compliance, and copilot; Microsoft 365 commercial products, such as Windows commercial on-premises and office licensed services; Microsoft 365 consumer products and cloud services, including Microsoft 365 consumer subscriptions, office licensed on-premises, and other consumer services; LinkedIn; dynamics products and cloud services, such as dynamics 365, cloud-based applications, and on-premises ERP and CRM applications. Its Intelligent Cloud segment provides Server products and cloud services comprising Azure and other cloud services, GitHub, Nuance Healthcare, virtual desktop offerings, and other cloud services; server products, including SQL and windows server, visual studio and system center related client access licenses, and other on-premises offerings; enterprise and partner services, such as enterprise support and nuance professional services, industry solutions, Microsoft partner network, and learning experience. The Personal Computing segment provides windows and devices, such as Windows OEM licensing and devices and surface and PC accessories; gaming services and solutions, such as Xbox hardware, content, and services, first- and third-party content Xbox game pass, subscriptions, and cloud gaming, advertising, and other cloud services; search and news advertising services that includes Bing and Copilot, Microsoft News and Edge, and third-party affiliates. It sells its products through OEMs, distributors, and resellers; and online and retail stores. The company was founded in 1975 and is headquartered in Redmond, Washington.
+
+── INCOME STATEMENT (Annual) ──
+                                                              2025-06-30    2024-06-30    2023-06-30    2022-06-30
+Tax Effect Of Unusual Items                                -7.708800e+07 -9.991800e+07 -2.850000e+06  4.375400e+07
+Tax Rate For Calcs                                          1.760000e-01  1.820000e-01  1.900000e-01  1.310000e-01
+Normalized EBITDA                                           1.606030e+11  1.335580e+11  1.051550e+11  9.990500e+10
+Total Unusual Items                                        -4.380000e+08 -5.490000e+08 -1.500000e+07  3.340000e+08
+Total Unusual Items Excluding Goodwill                     -4.380000e+08 -5.490000e+08 -1.500000e+07  3.340000e+08
+Net Income From Continuing Operation Net Minority Interest  1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Reconciled Depreciation                                     3.415300e+10  2.228700e+10  1.386100e+10  1.446000e+10
+Reconciled Cost Of Revenue                                  8.783100e+10  7.411400e+10  6.586300e+10  6.265000e+10
+EBITDA                                                      1.601650e+11  1.330090e+11  1.051400e+11  1.002390e+11
+EBIT                                                        1.260120e+11  1.107220e+11  9.127900e+10  8.577900e+10
+Net Interest Income                                         2.620000e+08  2.220000e+08  1.026000e+09  3.100000e+07
+Interest Expense                                            2.385000e+09  2.935000e+09  1.968000e+09  2.063000e+09
+Interest Income                                             2.647000e+09  3.157000e+09  2.994000e+09  2.094000e+09
+Normalized Income                                           1.021929e+11  8.858508e+10  7.237315e+10  7.244775e+10
+Net Income From Continuing And Discontinued Operation       1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Total Expenses                                              1.531960e+11  1.356890e+11  1.233920e+11  1.148870e+11
+Total Operating Income As Reported                          1.285280e+11  1.094330e+11  8.852300e+10  8.338300e+10
+Diluted Average Shares                                      7.465000e+09  7.469000e+09  7.472000e+09  7.540000e+09
+Basic Average Shares                                        7.433000e+09  7.431000e+09  7.446000e+09  7.496000e+09
+Diluted EPS                                                 1.364000e+01  1.180000e+01  9.680000e+00  9.650000e+00
+Basic EPS                                                   1.370000e+01  1.186000e+01  9.720000e+00  9.700000e+00
+Diluted NI Availto Com Stockholders                         1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Net Income Common Stockholders                              1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Net Income                                                  1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Net Income Including Noncontrolling Interests               1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Net Income Continuous Operations                            1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10
+Tax Provision                                               2.179500e+10  1.965100e+10  1.695000e+10  1.097800e+10
+Pretax Income                                               1.236270e+11  1.077870e+11  8.931100e+10  8.371600e+10
+Other Income Expense                                       -5.163000e+09 -1.868000e+09 -2.380000e+08  3.020000e+08
+Other Non Operating Income Expenses                        -4.725000e+09 -1.319000e+09 -2.230000e+08 -3.200000e+07
+Special Income Charges                                     -9.430000e+08 -2.060000e+08 -3.000000e+07 -1.010000e+08
+Write Off                                                   9.430000e+08  2.060000e+08  3.000000e+07  1.010000e+08
+Gain On Sale Of Security                                    5.050000e+08 -3.430000e+08  1.500000e+07  4.350000e+08
+Net Non Operating Interest Income Expense                   2.620000e+08  2.220000e+08  1.026000e+09  3.100000e+07
+Interest Expense Non Operating                              2.385000e+09  2.935000e+09  1.968000e+09  2.063000e+09
+Interest Income Non Operating                               2.647000e+09  3.157000e+09  2.994000e+09  2.094000e+09
+Operating Income                                            1.285280e+11  1.094330e+11  8.852300e+10  8.338300e+10
+Operating Expense                                           6.536500e+10  6.157500e+10  5.752900e+10  5.223700e+10
+Research And Development                                    3.248800e+10  2.951000e+10  2.719500e+10  2.451200e+10
+Selling General And Administration                          3.287700e+10  3.206500e+10  3.033400e+10  2.772500e+10
+Selling And Marketing Expense                               2.565400e+10  2.445600e+10  2.275900e+10  2.182500e+10
+General And Administrative Expense                          7.223000e+09  7.609000e+09  7.575000e+09  5.900000e+09
+Other Gand A                                                7.223000e+09  7.609000e+09  7.575000e+09  5.900000e+09
+Gross Profit                                                1.938930e+11  1.710080e+11  1.460520e+11  1.356200e+11
+Cost Of Revenue                                             8.783100e+10  7.411400e+10  6.586300e+10  6.265000e+10
+Total Revenue                                               2.817240e+11  2.451220e+11  2.119150e+11  1.982700e+11
+Operating Revenue                                           2.817240e+11  2.451220e+11  2.119150e+11  1.982700e+11
+
+── INCOME STATEMENT (Quarterly) ──
+                                                              2025-12-31    2025-09-30    2025-06-30    2025-03-31    2024-12-31
+Tax Effect Of Unusual Items                                 6.520000e+07  1.871500e+08  4.951251e+05  6.966000e+07 -2.032200e+08
+Tax Rate For Calcs                                          2.000000e-01  1.900000e-01  1.650420e-01  1.800000e-01  1.800000e-01
+Normalized EBITDA                                           5.785400e+10  4.707500e+10  4.443100e+10  4.032400e+10  3.675500e+10
+Total Unusual Items                                         3.260000e+08  9.850000e+08  3.000000e+06  3.870000e+08 -1.129000e+09
+Total Unusual Items Excluding Goodwill                      3.260000e+08  9.850000e+08  3.000000e+06  3.870000e+08 -1.129000e+09
+Net Income From Continuing Operation Net Minority Interest  3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Reconciled Depreciation                                     9.198000e+09  1.306100e+10  1.120300e+10  8.740000e+09  5.667000e+09
+Reconciled Cost Of Revenue                                  2.597800e+10  2.404300e+10  2.401400e+10  2.191900e+10  2.179900e+10
+EBITDA                                                      5.818000e+10  4.806000e+10  4.443400e+10  4.071100e+10  3.562600e+10
+EBIT                                                        4.898200e+10  3.499900e+10  3.323100e+10  3.197100e+10  2.995900e+10
+Net Interest Income                                         1.040000e+08  2.780000e+08  1.540000e+08  3.000000e+06  6.000000e+06
+Interest Expense                                            7.360000e+08  6.980000e+08  6.150000e+08  5.940000e+08  5.940000e+08
+Interest Income                                             8.400000e+08  9.760000e+08  7.690000e+08  5.970000e+08  6.000000e+08
+Normalized Income                                           3.819720e+10  2.694915e+10  2.723050e+10  2.550666e+10  2.503378e+10
+Net Income From Continuing And Discontinued Operation       3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Total Expenses                                              4.299800e+10  3.971200e+10  4.211800e+10  3.806600e+10  3.797900e+10
+Total Operating Income As Reported                          3.827500e+10  3.796100e+10  3.432300e+10  3.200000e+10  3.165300e+10
+Diluted Average Shares                                      7.460000e+09  7.466000e+09  7.461000e+09  7.461000e+09  7.468000e+09
+Basic Average Shares                                        7.431000e+09  7.433000e+09  7.432000e+09  7.434000e+09  7.435000e+09
+Diluted EPS                                                 5.160000e+00  3.720000e+00  3.650000e+00  3.460000e+00  3.230000e+00
+Basic EPS                                                   5.180000e+00  3.730000e+00  3.660000e+00  3.470000e+00  3.240000e+00
+Diluted NI Availto Com Stockholders                         3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Net Income Common Stockholders                              3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Net Income                                                  3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Net Income Including Noncontrolling Interests               3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Net Income Continuous Operations                            3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10
+Tax Provision                                               9.788000e+09  6.554000e+09  5.383000e+09  5.553000e+09  5.257000e+09
+Pretax Income                                               4.824600e+10  3.430100e+10  3.261600e+10  3.137700e+10  2.936500e+10
+Other Income Expense                                        9.867000e+09 -3.938000e+09 -1.861000e+09 -6.260000e+08 -2.294000e+09
+Other Non Operating Income Expenses                         9.541000e+09 -4.923000e+09 -1.864000e+09 -1.013000e+09 -1.165000e+09
+Special Income Charges                                     -5.900000e+07 -1.400000e+07 -4.500000e+07 -2.400000e+07 -8.670000e+08
+Write Off                                                   5.900000e+07  1.400000e+07  4.500000e+07  2.400000e+07  8.670000e+08
+Gain On Sale Of Security                                    3.850000e+08  9.990000e+08  4.800000e+07  4.110000e+08 -2.620000e+08
+Net Non Operating Interest Income Expense                   1.040000e+08  2.780000e+08  1.540000e+08  3.000000e+06  6.000000e+06
+Interest Expense Non Operating                              7.360000e+08  6.980000e+08  6.150000e+08  5.940000e+08  5.940000e+08
+Interest Income Non Operating                               8.400000e+08  9.760000e+08  7.690000e+08  5.970000e+08  6.000000e+08
+Operating Income                                            3.827500e+10  3.796100e+10  3.432300e+10  3.200000e+10  3.165300e+10
+Operating Expense                                           1.702000e+10  1.566900e+10  1.810400e+10  1.614700e+10  1.618000e+10
+Research And Development                                    8.504000e+09  8.146000e+09  8.829000e+09  8.198000e+09  7.917000e+09
+Selling General And Administration                          8.516000e+09  7.523000e+09  9.275000e+09  7.949000e+09  8.263000e+09
+Selling And Marketing Expense                               6.584000e+09  5.717000e+09  7.285000e+09  6.212000e+09  6.440000e+09
+General And Administrative Expense                          1.932000e+09  1.806000e+09  1.990000e+09  1.737000e+09  1.823000e+09
+Other Gand A                                                1.932000e+09  1.806000e+09  1.990000e+09  1.737000e+09  1.823000e+09
+Gross Profit                                                5.529500e+10  5.363000e+10  5.242700e+10  4.814700e+10  4.783300e+10
+Cost Of Revenue                                             2.597800e+10  2.404300e+10  2.401400e+10  2.191900e+10  2.179900e+10
+Total Revenue                                               8.127300e+10  7.767300e+10  7.644100e+10  7.006600e+10  6.963200e+10
+Operating Revenue                                           8.127300e+10  7.767300e+10  7.644100e+10  7.006600e+10  6.963200e+10
+
+── BALANCE SHEET (Annual) ──
+                                                          2025-06-30    2024-06-30    2023-06-30    2022-06-30    2021-06-30
+Ordinary Shares Number                                  7.434159e+09  7.434139e+09  7.432000e+09  7.464000e+09           NaN
+Share Issued                                            7.434159e+09  7.434139e+09  7.432000e+09  7.464000e+09           NaN
+Net Debt                                                1.290900e+10  3.331500e+10  1.253300e+10  3.585000e+10           NaN
+Total Debt                                              6.058800e+10  6.712700e+10  5.996500e+10  6.127000e+10           NaN
+Tangible Book Value                                     2.013660e+11  1.216600e+11  1.289710e+11  8.772000e+10           NaN
+Invested Capital                                        3.866300e+11  3.201070e+11  2.534600e+11  2.163230e+11           NaN
+Working Capital                                         4.991300e+10  3.444800e+10  8.010800e+10  7.460200e+10           NaN
+Net Tangible Assets                                     2.013660e+11  1.216600e+11  1.289710e+11  8.772000e+10           NaN
+Capital Lease Obligations                               1.743700e+10  1.549700e+10  1.272800e+10  1.148900e+10           NaN
+Common Stock Equity                                     3.434790e+11  2.684770e+11  2.062230e+11  1.665420e+11           NaN
+Total Capitalization                                    3.836310e+11  3.111650e+11  2.482130e+11  2.135740e+11           NaN
+Total Equity Gross Minority Interest                    3.434790e+11  2.684770e+11  2.062230e+11  1.665420e+11           NaN
+Stockholders Equity                                     3.434790e+11  2.684770e+11  2.062230e+11  1.665420e+11           NaN
+Gains Losses Not Affecting Retained Earnings           -3.347000e+09 -5.590000e+09 -6.343000e+09 -4.678000e+09           NaN
+Other Equity Adjustments                               -3.347000e+09 -5.590000e+09 -6.343000e+09 -4.678000e+09           NaN
+Retained Earnings                                       2.377310e+11  1.731440e+11  1.188480e+11  8.428100e+10           NaN
+Capital Stock                                           1.090950e+11  1.009230e+11  9.371800e+10  8.693900e+10           NaN
+Common Stock                                            1.090950e+11  1.009230e+11  9.371800e+10  8.693900e+10           NaN
+Total Liabilities Net Minority Interest                 2.755240e+11  2.436860e+11  2.057530e+11  1.982980e+11           NaN
+Total Non Current Liabilities Net Minority Interest     1.343060e+11  1.184000e+11  1.016040e+11  1.032160e+11           NaN
+Other Non Current Liabilities                           4.518600e+10  2.706400e+10  1.798100e+10  1.552600e+10           NaN
+Tradeand Other Payables Non Current                     2.598600e+10  2.793100e+10  2.556000e+10  2.606900e+10           NaN
+Non Current Deferred Liabilities                        5.545000e+09  5.220000e+09  3.345000e+09  3.100000e+09           NaN
+Non Current Deferred Revenue                            2.710000e+09  2.602000e+09  2.912000e+09  2.870000e+09           NaN
+Non Current Deferred Taxes Liabilities                  2.835000e+09  2.618000e+09  4.330000e+08  2.300000e+08           NaN
+Long Term Debt And Capital Lease Obligation             5.758900e+10  5.818500e+10  5.471800e+10  5.852100e+10           NaN
+Long Term Capital Lease Obligation                      1.743700e+10  1.549700e+10  1.272800e+10  1.148900e+10           NaN
+Long Term Debt                                          4.015200e+10  4.268800e+10  4.199000e+10  4.703200e+10           NaN
+Current Liabilities                                     1.412180e+11  1.252860e+11  1.041490e+11  9.508200e+10           NaN
+Other Current Liabilities                               2.502000e+10  1.918500e+10  1.474500e+10  1.306700e+10           NaN
+Current Deferred Liabilities                            6.455500e+10  5.758200e+10  5.090100e+10  4.553800e+10           NaN
+Current Deferred Revenue                                6.455500e+10  5.758200e+10  5.090100e+10  4.553800e+10           NaN
+Current Debt And Capital Lease Obligation               2.999000e+09  8.942000e+09  5.247000e+09  2.749000e+09           NaN
+Current Debt                                            2.999000e+09  8.942000e+09  5.247000e+09  2.749000e+09           NaN
+Other Current Borrowings                                2.999000e+09  2.249000e+09  5.247000e+09           NaN           NaN
+Commercial Paper                                        0.000000e+00  6.693000e+09  0.000000e+00           NaN           NaN
+Pensionand Other Post Retirement Benefit Plans Current  1.370900e+10  1.256400e+10  1.100900e+10  1.066100e+10           NaN
+Payables And Accrued Expenses                           3.493500e+10  2.701300e+10  2.224700e+10  2.306700e+10           NaN
+Payables                                                3.493500e+10  2.701300e+10  2.224700e+10  2.306700e+10           NaN
+Total Tax Payable                                       7.211000e+09  5.017000e+09  4.152000e+09  4.067000e+09           NaN
+Income Tax Payable                                      7.211000e+09  5.017000e+09  4.152000e+09  4.067000e+09           NaN
+Accounts Payable                                        2.772400e+10  2.199600e+10  1.809500e+10  1.900000e+10           NaN
+Total Assets                                            6.190030e+11  5.121630e+11  4.119760e+11  3.648400e+11           NaN
+Total Non Current Assets                                4.278720e+11  3.524290e+11  2.277190e+11  1.951560e+11           NaN
+Other Non Current Assets                                4.056500e+10  3.646000e+10  3.060100e+10  2.189700e+10           NaN
+Financial Assets                                        2.720000e+08  0.000000e+00  0.000000e+00  0.000000e+00           NaN
+Investments And Advances                                1.513300e+10  1.460000e+10  9.879000e+09  6.891000e+09           NaN
+Investmentin Financial Assets                           2.460000e+09  1.500000e+09  0.000000e+00  0.000000e+00           NaN
+Available For Sale Securities                           2.460000e+09  1.500000e+09           NaN           NaN           NaN
+Long Term Equity Investment                             1.267300e+10  1.310000e+10  9.879000e+09  6.891000e+09           NaN
+Goodwill And Other Intangible Assets                    1.421130e+11  1.468170e+11  7.725200e+10  7.882200e+10           NaN
+Other Intangible Assets                                 2.260400e+10  2.759700e+10  9.366000e+09  1.129800e+10           NaN
+Goodwill                                                1.195090e+11  1.192200e+11  6.788600e+10  6.752400e+10           NaN
+Net PPE                                                 2.297890e+11  1.545520e+11  1.099870e+11  8.754600e+10           NaN
+Accumulated Depreciation                               -9.365300e+10 -7.642100e+10 -6.825100e+10 -5.966000e+10           NaN
+Gross PPE                                               3.234420e+11  2.309730e+11  1.782380e+11  1.472060e+11           NaN
+Leases                                                  1.211700e+10  9.594000e+09  8.537000e+09  7.819000e+09           NaN
+Other Properties                                        2.482300e+10  1.896100e+10  1.434600e+10  1.314800e+10           NaN
+Machinery Furniture Equipment                           1.392430e+11  1.003120e+11  8.120700e+10  6.649100e+10           NaN
+Buildings And Improvements                              1.379210e+11  9.394300e+10  6.846500e+10  5.501400e+10           NaN
+Land And Improvements                                   9.338000e+09  8.163000e+09  5.683000e+09  4.734000e+09           NaN
+Properties                                              0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00           NaN
+Current Assets                                          1.911310e+11  1.597340e+11  1.842570e+11  1.696840e+11           NaN
+Other Current Assets                                    2.572300e+10  2.602100e+10  2.180700e+10  1.692400e+10           NaN
+Hedging Assets Current                                  1.000000e+07  1.200000e+07  6.000000e+06  8.000000e+06           NaN
+Inventory                                               9.380000e+08  1.246000e+09  2.500000e+09  3.742000e+09           NaN
+Finished Goods                                                   NaN  8.450000e+08  1.768000e+09  2.516000e+09  1.367000e+09
+Work In Process                                                  NaN  7.000000e+06  2.300000e+07  8.200000e+07  7.900000e+07
+Raw Materials                                                    NaN  3.940000e+08  7.090000e+08  1.144000e+09  1.190000e+09
+Receivables                                             6.990500e+10  5.692400e+10  4.868800e+10  4.426100e+10           NaN
+Accounts Receivable                                     6.990500e+10  5.692400e+10  4.868800e+10  4.426100e+10           NaN
+Allowance For Doubtful Accounts Receivable             -9.440000e+08 -8.300000e+08 -6.500000e+08 -6.330000e+08           NaN
+Gross Accounts Receivable                               7.084900e+10  5.775400e+10  4.933800e+10  4.489400e+10           NaN
+Cash Cash Equivalents And Short Term Investments        9.455500e+10  7.553100e+10  1.112560e+11  1.047490e+11           NaN
+Other Short Term Investments                            6.431300e+10  5.721600e+10  7.655200e+10  9.081800e+10           NaN
+Cash And Cash Equivalents                               3.024200e+10  1.831500e+10  3.470400e+10  1.393100e+10           NaN
+Cash Equivalents                                        1.853100e+10  6.744000e+09  2.622600e+10  5.673000e+09           NaN
+Cash Financial                                          1.171100e+10  1.157100e+10  8.478000e+09  8.258000e+09           NaN
+
+── CASH FLOW (Annual) ──
+                                                  2025-06-30    2024-06-30    2023-06-30    2022-06-30    2021-06-30
+Free Cash Flow                                  7.161100e+10  7.407100e+10  5.947500e+10  6.514900e+10           NaN
+Repurchase Of Capital Stock                    -1.842000e+10 -1.725400e+10 -2.224500e+10 -3.269600e+10           NaN
+Repayment Of Debt                              -3.216000e+09 -2.907000e+10 -2.750000e+09 -9.023000e+09           NaN
+Issuance Of Debt                                0.000000e+00  2.439500e+10  0.000000e+00  0.000000e+00           NaN
+Issuance Of Capital Stock                       2.056000e+09  2.002000e+09  1.866000e+09  1.841000e+09           NaN
+Capital Expenditure                            -6.455100e+10 -4.447700e+10 -2.810700e+10 -2.388600e+10           NaN
+End Cash Position                               3.024200e+10  1.831500e+10  3.470400e+10  1.393100e+10           NaN
+Beginning Cash Position                         1.831500e+10  3.470400e+10  1.393100e+10  1.422400e+10           NaN
+Effect Of Exchange Rate Changes                 6.300000e+07 -2.100000e+08 -1.940000e+08 -1.410000e+08           NaN
+Changes In Cash                                 1.186400e+10 -1.617900e+10  2.096700e+10 -1.520000e+08           NaN
+Financing Cash Flow                            -5.169900e+10 -3.775700e+10 -4.393500e+10 -5.887600e+10           NaN
+Cash Flow From Continuing Financing Activities -5.169900e+10 -3.775700e+10 -4.393500e+10 -5.887600e+10           NaN
+Net Other Financing Charges                    -2.291000e+09 -1.309000e+09 -1.006000e+09 -8.630000e+08           NaN
+Cash Dividends Paid                            -2.408200e+10 -2.177100e+10 -1.980000e+10 -1.813500e+10           NaN
+Common Stock Dividend Paid                     -2.408200e+10 -2.177100e+10 -1.980000e+10 -1.813500e+10           NaN
+Net Common Stock Issuance                      -1.636400e+10 -1.525200e+10 -2.037900e+10 -3.085500e+10           NaN
+Common Stock Payments                          -1.842000e+10 -1.725400e+10 -2.224500e+10 -3.269600e+10           NaN
+Common Stock Issuance                           2.056000e+09  2.002000e+09  1.866000e+09  1.841000e+09           NaN
+Net Issuance Payments Of Debt                  -8.962000e+09  5.750000e+08 -2.750000e+09 -9.023000e+09           NaN
+Net Short Term Debt Issuance                   -5.746000e+09  5.250000e+09  0.000000e+00  0.000000e+00           NaN
+Short Term Debt Issuance                                 NaN  5.250000e+09  0.000000e+00  0.000000e+00           NaN
+Net Long Term Debt Issuance                    -3.216000e+09 -4.675000e+09 -2.750000e+09 -9.023000e+09           NaN
+Long Term Debt Payments                        -3.216000e+09 -2.907000e+10 -2.750000e+09 -9.023000e+09           NaN
+Long Term Debt Issuance                         0.000000e+00  2.439500e+10  0.000000e+00  0.000000e+00           NaN
+Investing Cash Flow                            -7.259900e+10 -9.697000e+10 -2.268000e+10 -3.031100e+10           NaN
+Cash Flow From Continuing Investing Activities -7.259900e+10 -9.697000e+10 -2.268000e+10 -3.031100e+10           NaN
+Net Other Investing Changes                     2.317000e+09 -1.298000e+09 -3.116000e+09 -2.825000e+09           NaN
+Net Investment Purchase And Sale               -4.387000e+09  1.793700e+10  1.021300e+10  1.843800e+10           NaN
+Sale Of Investment                              2.538800e+10  3.566900e+10  4.786400e+10  4.489400e+10           NaN
+Purchase Of Investment                         -2.977500e+10 -1.773200e+10 -3.765100e+10 -2.645600e+10           NaN
+Net Business Purchase And Sale                 -5.978000e+09 -6.913200e+10 -1.670000e+09 -2.203800e+10           NaN
+Purchase Of Business                           -5.978000e+09 -6.913200e+10 -1.670000e+09 -2.203800e+10           NaN
+Net PPE Purchase And Sale                      -6.455100e+10 -4.447700e+10 -2.810700e+10 -2.388600e+10           NaN
+Purchase Of PPE                                -6.455100e+10 -4.447700e+10 -2.810700e+10 -2.388600e+10           NaN
+Operating Cash Flow                             1.361620e+11  1.185480e+11  8.758200e+10  8.903500e+10           NaN
+Cash Flow From Continuing Operating Activities  1.361620e+11  1.185480e+11  8.758200e+10  8.903500e+10           NaN
+Change In Working Capital                      -5.350000e+09  1.824000e+09 -2.388000e+09  4.460000e+08           NaN
+Change In Other Working Capital                 5.400000e+09  7.035000e+09  5.177000e+09  5.805000e+09           NaN
+Change In Other Current Liabilities             4.947000e+09  5.616000e+09  2.825000e+09  3.169000e+09           NaN
+Change In Other Current Assets                 -5.994000e+09 -8.465000e+09 -4.824000e+09 -3.514000e+09           NaN
+Change In Payables And Accrued Expense          5.690000e+08  3.545000e+09 -2.721000e+09  2.943000e+09           NaN
+Change In Payable                               5.690000e+08  3.545000e+09 -2.721000e+09  2.943000e+09           NaN
+Change In Account Payable                       5.690000e+08  3.545000e+09 -2.721000e+09  2.943000e+09           NaN
+Change In Tax Payable                                    NaN  1.687000e+09 -3.580000e+08  6.960000e+08 -2.309000e+09
+Change In Income Tax Payable                             NaN  1.687000e+09 -3.580000e+08  6.960000e+08 -2.309000e+09
+Change In Inventory                             3.090000e+08  1.284000e+09  1.242000e+09 -1.123000e+09           NaN
+Change In Receivables                          -1.058100e+10 -7.191000e+09 -4.087000e+09 -6.834000e+09           NaN
+Changes In Account Receivables                 -1.058100e+10 -7.191000e+09 -4.087000e+09 -6.834000e+09           NaN
+Stock Based Compensation                        1.197400e+10  1.073400e+10  9.611000e+09  7.502000e+09           NaN
+Unrealized Gain Loss On Investment Securities  -5.360000e+08 -1.460000e+08 -3.030000e+08 -5.090000e+08           NaN
+Asset Impairment Charge                         9.430000e+08  2.060000e+08  3.000000e+07  1.010000e+08           NaN
+Deferred Tax                                   -7.056000e+09 -4.738000e+09 -6.059000e+09 -5.702000e+09           NaN
+Deferred Income Tax                            -7.056000e+09 -4.738000e+09 -6.059000e+09 -5.702000e+09           NaN
+Depreciation Amortization Depletion             3.415300e+10  2.228700e+10  1.386100e+10  1.446000e+10           NaN
+Depreciation And Amortization                   3.415300e+10  2.228700e+10  1.386100e+10  1.446000e+10           NaN
+Depreciation                                    3.415300e+10  2.228700e+10  1.386100e+10  1.446000e+10           NaN
+Operating Gains Losses                          2.020000e+08  2.450000e+08  4.690000e+08 -1.000000e+06           NaN
+Gain Loss On Investment Securities              2.020000e+08  2.450000e+08  4.690000e+08 -1.000000e+06           NaN
+Net Income From Continuing Operations           1.018320e+11  8.813600e+10  7.236100e+10  7.273800e+10           NaN
+
+── CASH FLOW (Quarterly) ──
+                                                  2025-12-31    2025-09-30    2025-06-30    2025-03-31    2024-12-31    2024-09-30    2024-06-30
+Free Cash Flow                                  5.882000e+09  2.566300e+10  2.556800e+10  2.029900e+10  6.487000e+09           NaN           NaN
+Repurchase Of Capital Stock                    -7.415000e+09 -5.650000e+09 -4.546000e+09 -4.781000e+09 -4.986000e+09           NaN           NaN
+Repayment Of Debt                              -3.000000e+09  0.000000e+00  0.000000e+00 -2.250000e+09  0.000000e+00           NaN           NaN
+Issuance Of Debt                                         NaN           NaN  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00  5.447000e+09
+Issuance Of Capital Stock                       2.590000e+08  6.890000e+08  5.480000e+08  5.460000e+08  2.560000e+08           NaN           NaN
+Capital Expenditure                            -2.987600e+10 -1.939400e+10 -1.707900e+10 -1.674500e+10 -1.580400e+10           NaN           NaN
+End Cash Position                               2.429600e+10  2.884900e+10  3.024200e+10  2.882800e+10  1.748200e+10           NaN           NaN
+Beginning Cash Position                         2.884900e+10  3.024200e+10  2.882800e+10  1.748200e+10  2.084000e+10           NaN           NaN
+Effect Of Exchange Rate Changes                 1.100000e+07 -9.200000e+07  1.830000e+08  5.200000e+07 -2.940000e+08           NaN           NaN
+Changes In Cash                                -4.564000e+09 -1.301000e+09  1.231000e+09  1.129400e+10 -3.064000e+09           NaN           NaN
+Financing Cash Flow                            -1.761700e+10 -1.179900e+10 -1.084400e+10 -1.303600e+10 -1.124300e+10           NaN           NaN
+Cash Flow From Continuing Financing Activities -1.761700e+10 -1.179900e+10 -1.084400e+10 -1.303600e+10 -1.124300e+10           NaN           NaN
+Net Other Financing Charges                    -6.990000e+08 -6.690000e+08 -6.770000e+08 -3.820000e+08 -3.430000e+08           NaN           NaN
+Cash Dividends Paid                            -6.762000e+09 -6.169000e+09 -6.169000e+09 -6.169000e+09 -6.170000e+09           NaN           NaN
+Common Stock Dividend Paid                     -6.762000e+09 -6.169000e+09 -6.169000e+09 -6.169000e+09 -6.170000e+09           NaN           NaN
+Net Common Stock Issuance                      -7.156000e+09 -4.961000e+09 -3.998000e+09 -4.235000e+09 -4.730000e+09           NaN           NaN
+Common Stock Payments                          -7.415000e+09 -5.650000e+09 -4.546000e+09 -4.781000e+09 -4.986000e+09           NaN           NaN
+Common Stock Issuance                           2.590000e+08  6.890000e+08  5.480000e+08  5.460000e+08  2.560000e+08           NaN           NaN
+Net Issuance Payments Of Debt                  -3.000000e+09  0.000000e+00  0.000000e+00 -2.250000e+09  0.000000e+00           NaN           NaN
+Net Short Term Debt Issuance                    0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00           NaN           NaN
+Short Term Debt Payments                        0.000000e+00           NaN           NaN           NaN  0.000000e+00           NaN           NaN
+Net Long Term Debt Issuance                    -3.000000e+09  0.000000e+00  0.000000e+00 -2.250000e+09  0.000000e+00           NaN           NaN
+Long Term Debt Payments                        -3.000000e+09  0.000000e+00  0.000000e+00 -2.250000e+09  0.000000e+00           NaN           NaN
+Long Term Debt Issuance                                  NaN           NaN  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00  1.970000e+08
+Investing Cash Flow                            -2.270500e+10 -3.455900e+10 -3.057200e+10 -1.271400e+10 -1.411200e+10           NaN           NaN
+Cash Flow From Continuing Investing Activities -2.270500e+10 -3.455900e+10 -3.057200e+10 -1.271400e+10 -1.411200e+10           NaN           NaN
+Net Other Investing Changes                    -6.370000e+08 -6.209000e+09  2.642000e+09  6.040000e+08 -1.600000e+07           NaN           NaN
+Net Investment Purchase And Sale                8.263000e+09 -8.378000e+09 -1.439200e+10  4.408000e+09  3.113000e+09           NaN           NaN
+Sale Of Investment                              1.810800e+10  9.293000e+09  7.239000e+09  8.882000e+09  5.163000e+09           NaN           NaN
+Purchase Of Investment                         -9.845000e+09 -1.767100e+10 -2.163100e+10 -4.474000e+09 -2.050000e+09           NaN           NaN
+Net Business Purchase And Sale                 -4.550000e+08 -5.780000e+08 -1.743000e+09 -9.810000e+08 -1.405000e+09           NaN           NaN
+Purchase Of Business                           -4.550000e+08 -5.780000e+08 -1.743000e+09 -9.810000e+08 -1.405000e+09           NaN           NaN
+Net PPE Purchase And Sale                      -2.987600e+10 -1.939400e+10 -1.707900e+10 -1.674500e+10 -1.580400e+10           NaN           NaN
+Purchase Of PPE                                -2.987600e+10 -1.939400e+10 -1.707900e+10 -1.674500e+10 -1.580400e+10           NaN           NaN
+Operating Cash Flow                             3.575800e+10  4.505700e+10  4.264700e+10  3.704400e+10  2.229100e+10           NaN           NaN
+Cash Flow From Continuing Operating Activities  3.575800e+10  4.505700e+10  4.264700e+10  3.704400e+10  2.229100e+10           NaN           NaN
+Change In Working Capital                      -9.632000e+09 -2.180000e+08  3.303000e+09  2.042000e+09 -1.155100e+10           NaN           NaN
+Change In Other Working Capital                -8.403000e+09 -8.362000e+09  1.940400e+10  2.660000e+08 -9.733000e+09           NaN           NaN
+Change In Other Current Liabilities             1.609000e+09 -5.984000e+09  4.079000e+09  2.448000e+09  3.933000e+09           NaN           NaN
+Change In Other Current Assets                 -6.690000e+08 -1.556000e+09 -3.268000e+09  5.580000e+08 -1.442000e+09           NaN           NaN
+Change In Payables And Accrued Expense          1.197000e+09 -6.140000e+08 -6.520000e+08  1.179000e+09  9.580000e+08           NaN           NaN
+Change In Payable                               1.197000e+09 -6.140000e+08 -6.520000e+08  1.179000e+09  9.580000e+08           NaN           NaN
+Change In Account Payable                       1.197000e+09 -6.140000e+08 -6.520000e+08  1.179000e+09  9.580000e+08           NaN           NaN
+Change In Tax Payable                                    NaN           NaN           NaN  1.298000e+09 -3.395000e+09  1.016000e+09 -8.060000e+08
+Change In Income Tax Payable                             NaN           NaN           NaN  1.298000e+09 -3.395000e+09  1.016000e+09 -8.060000e+08
+Change In Inventory                             7.000000e+07 -1.920000e+08 -8.100000e+07  5.200000e+07  7.110000e+08           NaN           NaN
+Change In Receivables                          -3.436000e+09  1.649000e+10 -1.617900e+10 -2.461000e+09 -5.978000e+09           NaN           NaN
+Changes In Account Receivables                 -3.436000e+09  1.649000e+10 -1.617900e+10 -2.461000e+09 -5.978000e+09           NaN           NaN
+Stock Based Compensation                        3.219000e+09  2.983000e+09  3.073000e+09  2.980000e+09  3.089000e+09           NaN           NaN
+Unrealized Gain Loss On Investment Securities            NaN  6.350000e+08  3.600000e+07 -1.350000e+08 -2.500000e+07 -4.120000e+08           NaN
+Asset Impairment Charge                                  NaN  1.400000e+07  4.500000e+07  2.400000e+07  8.670000e+08  7.000000e+06           NaN
+Deferred Tax                                    4.446000e+09  2.491000e+09 -2.221000e+09 -2.244000e+09 -1.158000e+09           NaN           NaN
+Deferred Income Tax                             4.446000e+09  2.491000e+09 -2.221000e+09 -2.244000e+09 -1.158000e+09           NaN           NaN
+Depreciation Amortization Depletion             9.198000e+09  1.306100e+10  1.120300e+10  8.740000e+09  5.667000e+09           NaN           NaN
+Depreciation And Amortization                   9.198000e+09  1.306100e+10  1.120300e+10  8.740000e+09  5.667000e+09           NaN           NaN
+Depreciation                                    9.198000e+09  1.306100e+10  1.120300e+10  8.740000e+09  5.667000e+09           NaN           NaN
+Operating Gains Losses                         -9.931000e+09 -1.656000e+09 -2.500000e+07 -1.870000e+08  2.136000e+09           NaN           NaN
+Gain Loss On Investment Securities                       NaN -1.656000e+09 -2.500000e+07 -1.870000e+08  1.340000e+08  2.800000e+08           NaN
+Net Income From Continuing Operations           3.845800e+10  2.774700e+10  2.723300e+10  2.582400e+10  2.410800e+10           NaN           NaN
+
+── ANALYST RECOMMENDATIONS (Recent) ──
+  period  strongBuy  buy  hold  sell  strongSell
+0     0m         10   44     3     0           0
+1    -1m         12   45     1     0           0
+2    -2m         12   44     1     0           0
+3    -3m         12   44     1     0           0
+
+── EARNINGS ESTIMATES ──
+             avg    low   high  yearAgoEps  numberOfAnalysts  growth
+period                                                              
+0q       4.08551   3.70   5.30      3.4600                29  0.1808
++1q      4.25591   3.74   5.54      3.6500                29  0.1660
+0y      17.19340  16.47  19.71     13.6400                30  0.2605
++1y     18.99006  16.61  24.31     17.1934                36  0.1045
+
+── REVENUE ESTIMATES ──
+                 avg           low          high  numberOfAnalysts  yearAgoRevenue  growth
+period                                                                                    
+0q       81357600870   80683000000   82234492290                39     70066000000  0.1612
++1q      87613920410   84857000000   89542000000                38     76441000000  0.1462
+0y      327771518170  320447000000  331512052020                47    281724000000  0.1634
++1y     378144082280  356510000000  397525255600                52    327771518170  0.1537
+
+── TOP INSTITUTIONAL HOLDERS ──
+  Date Reported                           Holder  pctHeld     Shares         Value  pctChange
+0    2025-12-31               Vanguard Group Inc   0.0967  717942580  281964761858     0.0227
+1    2025-12-31                   Blackrock Inc.   0.0811  601897495  236389216308     0.0170
+2    2025-12-31         State Street Corporation   0.0412  306150608  120237586796     0.0213
+3    2025-12-31                         FMR, LLC   0.0271  200948745   78920608148    -0.0453
+4    2025-12-31    Geode Capital Management, LLC   0.0246  182618400   71721548632     0.0106
+5    2025-12-31              JPMORGAN CHASE & CO   0.0199  147759850   58031202046    -0.5348
+6    2025-12-31    Price (T.Rowe) Associates Inc   0.0169  125709121   49370998953    -0.0489
+7    2025-12-31                   Morgan Stanley   0.0163  121220561   47608161943     0.0082
+8    2025-12-31                      NORGES BANK   0.0141  104761241   41143928767     0.0320
+9    2025-12-31  Capital International Investors   0.0110   81585381   32041841737     0.0276
+
+── MAJOR HOLDERS ──
+Breakdown                          Value
+insidersPercentHeld              0.00309
+institutionsPercentHeld          0.75859
+institutionsFloatPercentHeld     0.76095
+institutionsCount             8008.00000
+
+── INSIDER TRANSACTIONS (Form 4, Recent 60) ──
+    Shares     Value URL                                         Text             Insider                 Position Transaction Start Date Ownership
+0     5000   1986750              Purchase at price 397.35 per share.     STANTON JOHN W.                 Director             2026-02-18         D
+1      145         0      Stock Award(Grant) at price 0.00 per share.     STANTON JOHN W.                 Director             2026-01-30         D
+2      145         0      Stock Award(Grant) at price 0.00 per share.           LIST TERI                 Director             2026-01-30         D
+3      145         0      Stock Award(Grant) at price 0.00 per share.    SCHARF CHARLES W                 Director             2026-01-30         D
+4      145         0      Stock Award(Grant) at price 0.00 per share.     MASON MARK A.L.                 Director             2026-01-30         D
+5      150         0              Stock Gift at price 0.00 per share.    HOGAN KATHLEEN T                  Officer             2025-12-10         D
+6     2850   1364352                  Sale at price 478.72 per share.      NUMOTO TAKESHI                  Officer             2025-12-04         D
+7      130         0      Stock Award(Grant) at price 0.00 per share.    SCHARF CHARLES W                 Director             2025-12-04         D
+8      130         0      Stock Award(Grant) at price 0.00 per share.     STANTON JOHN W.                 Director             2025-12-04         D
+9      130         0      Stock Award(Grant) at price 0.00 per share.           LIST TERI                 Director             2025-12-04         D
+10     130         0      Stock Award(Grant) at price 0.00 per share.     MASON MARK A.L.                 Director             2025-12-04         D
+11   12750   6266829                  Sale at price 491.52 per share.      ALTHOFF JUDSON                  Officer             2025-12-02         D
+12    3463         0              Stock Gift at price 0.00 per share.      ALTHOFF JUDSON                  Officer             2025-11-20         D
+13    3977         0              Stock Gift at price 0.00 per share.       NADELLA SATYA  Chief Executive Officer             2025-11-10         D
+14   10000         0              Stock Gift at price 0.00 per share.  SMITH BRADFORD LEE                President             2025-11-06         D
+15   38500  19967707         Sale at price 518.49 - 519.21 per share.  SMITH BRADFORD LEE                President             2025-11-03         D
+16   26151         0      Stock Award(Grant) at price 0.00 per share.  SMITH BRADFORD LEE                President             2025-09-15         D
+17    4022         0      Stock Award(Grant) at price 0.00 per share.         COLEMAN AMY                  Officer             2025-09-15         D
+18    4358         0      Stock Award(Grant) at price 0.00 per share.         COLEMAN AMY                  Officer             2025-09-15         D
+19   26151         0      Stock Award(Grant) at price 0.00 per share.      ALTHOFF JUDSON                  Officer             2025-09-15         D
+20   11583         0      Stock Award(Grant) at price 0.00 per share.      NUMOTO TAKESHI                  Officer             2025-09-15         D
+21   26151         0      Stock Award(Grant) at price 0.00 per share.          HOOD AMY E  Chief Financial Officer             2025-09-15         D
+22    6513         0      Stock Award(Grant) at price 0.00 per share.    HOGAN KATHLEEN T                  Officer             2025-09-15         D
+23     125         0      Stock Award(Grant) at price 0.00 per share.    SCHARF CHARLES W                 Director             2025-09-10         D
+24     125         0      Stock Award(Grant) at price 0.00 per share.     STANTON JOHN W.                 Director             2025-09-10         D
+25     125         0      Stock Award(Grant) at price 0.00 per share.           LIST TERI                 Director             2025-09-10         D
+26     125         0      Stock Award(Grant) at price 0.00 per share.     MASON MARK A.L.                 Director             2025-09-10         D
+27  149205  75315121         Sale at price 503.00 - 507.56 per share.       NADELLA SATYA  Chief Executive Officer             2025-09-03         D
+28  308870         0      Stock Award(Grant) at price 0.00 per share.       NADELLA SATYA  Chief Executive Officer             2025-09-02         D
+29   47877         0      Stock Award(Grant) at price 0.00 per share.  SMITH BRADFORD LEE                President             2025-09-02         D
+30   45220         0      Stock Award(Grant) at price 0.00 per share.      ALTHOFF JUDSON                  Officer             2025-09-02         D
+31   17223         0      Stock Award(Grant) at price 0.00 per share.      NUMOTO TAKESHI                  Officer             2025-09-02         D
+32   54053         0      Stock Award(Grant) at price 0.00 per share.          HOOD AMY E  Chief Financial Officer             2025-09-02         D
+33   20386         0      Stock Award(Grant) at price 0.00 per share.    HOGAN KATHLEEN T                  Officer             2025-09-02         D
+34    3813         0      Stock Award(Grant) at price 0.00 per share.       JOLLA ALICE L                  Officer             2025-08-29         D
+35    4850   2557506         Sale at price 525.56 - 528.56 per share.      NUMOTO TAKESHI                  Officer             2025-08-12         D
+36   20000         0              Stock Gift at price 0.00 per share.  SMITH BRADFORD LEE                President             2025-08-11         D
+37     132         0      Stock Award(Grant) at price 0.00 per share.    SCHARF CHARLES W                 Director             2025-06-10         D
+38     132         0      Stock Award(Grant) at price 0.00 per share.     STANTON JOHN W.                 Director             2025-06-10         D
+39     132         0      Stock Award(Grant) at price 0.00 per share.     MASON MARK A.L.                 Director             2025-06-10         D
+40     132         0      Stock Award(Grant) at price 0.00 per share.  LIST-STOLL TERI L.                 Director             2025-06-10         D
+41    3000   1389000                  Sale at price 463.00 per share.      NUMOTO TAKESHI                  Officer             2025-06-03         D
+42    1000    460008                  Sale at price 460.01 per share.      NUMOTO TAKESHI                  Officer             2025-05-30         D
+43   21500   9756152                  Sale at price 453.77 per share.    HOGAN KATHLEEN T                  Officer             2025-05-21         D
+44   16000   7330817         Sale at price 457.97 - 458.46 per share.      ALTHOFF JUDSON                  Officer             2025-05-19         D
+45   13242   5985886                  Sale at price 452.01 per share.         COLEMAN AMY                  Officer             2025-05-15         D
+46    3842   1684498         Sale at price 390.57 - 438.82 per share.  SMITH BRADFORD LEE                President             2025-05-05         D
+47   81000  35302945         Sale at price 433.17 - 436.29 per share.  SMITH BRADFORD LEE                President             2025-05-05         D
+48    3842   1450221              Purchase at price 377.46 per share.  SMITH BRADFORD LEE                President             2025-04-23         D
+49   10370         0      Stock Award(Grant) at price 0.00 per share.         COLEMAN AMY                  Officer             2025-04-15         D
+50     151         0      Stock Award(Grant) at price 0.00 per share.    SCHARF CHARLES W                 Director             2025-01-31         D
+51     151         0      Stock Award(Grant) at price 0.00 per share.     STANTON JOHN W.                 Director             2025-01-31         D
+52     151         0      Stock Award(Grant) at price 0.00 per share.     MASON MARK A.L.                 Director             2025-01-31         D
+53     151         0      Stock Award(Grant) at price 0.00 per share.  LIST-STOLL TERI L.                 Director             2025-01-31         D
+54    2500   1118530                  Sale at price 447.41 per share.      NUMOTO TAKESHI                  Officer             2024-12-09         D
+55     132         0      Stock Award(Grant) at price 0.00 per share.    SCHARF CHARLES W                 Director             2024-12-09         D
+56     132         0      Stock Award(Grant) at price 0.00 per share.     STANTON JOHN W.                 Director             2024-12-09         D
+57     132         0      Stock Award(Grant) at price 0.00 per share.           LIST TERI                 Director             2024-12-09         D
+58     132         0      Stock Award(Grant) at price 0.00 per share.     MASON MARK A.L.                 Director             2024-12-09         D
+59    2000    874634                  Sale at price 437.32 per share.      NUMOTO TAKESHI                  Officer             2024-12-04         D
+
+── INSIDER ROSTER ──
+                 Name                 Position URL Most Recent Transaction Latest Transaction Date  Shares Owned Directly Position Direct Date
+0      ALTHOFF JUDSON                  Officer                        Sale              2025-12-02                 129349           2025-12-02
+1         COLEMAN AMY                  Officer          Stock Award(Grant)              2025-09-15                  45923           2025-09-15
+2    HOGAN KATHLEEN T                  Officer                  Stock Gift              2025-12-10                 151232           2025-12-10
+3           LIST TERI                 Director          Stock Award(Grant)              2026-01-30                   2947           2026-01-30
+4     MASON MARK A.L.                 Director          Stock Award(Grant)              2026-01-30                   1675           2026-01-30
+5       NADELLA SATYA  Chief Executive Officer                  Stock Gift              2025-11-10                 896595           2025-11-10
+6      NUMOTO TAKESHI                  Officer                        Sale              2025-12-04                  55781           2025-12-04
+7    SCHARF CHARLES W                 Director          Stock Award(Grant)              2026-01-30                  45417           2026-01-30
+8  SMITH BRADFORD LEE                President                  Stock Gift              2025-11-06                 451597           2025-11-06
+9     STANTON JOHN W.                 Director                    Purchase              2026-02-18                  87527           2026-02-18
+
+── INSIDER PURCHASES (6m summary) ──
+       Insider Purchases Last 6m      Shares  Trans
+0                      Purchases    630403.0     32
+1                          Sales    207147.0      5
+2    Net Shares Purchased (Sold)    423256.0     37
+3      Total Insider Shares Held  22945192.0   <NA>
+4  % Net Shares Purchased (Sold)       0.019   <NA>
+5                   % Buy Shares       0.028   <NA>
+6                  % Sell Shares       0.009   <NA>
+
+── PRICE HISTORY (1 Year) ──
+  52-Week High : $552.24
+  52-Week Low  : $342.17
+  Current      : $392.74
+  YTD Return   : -0.3%
+  Saved → stock_research/msft/price_history.csv

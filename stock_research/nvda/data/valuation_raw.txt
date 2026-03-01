@@ -1,0 +1,45 @@
+
+======================================================================
+  VALUATION ANALYSIS — NVDA
+======================================================================
+
+── Current Snapshot ──
+  Price:          $177.19
+  Market Cap:     $4305.72B
+  Net Debt:       $-51.14B
+  EV:             $4254.57B
+  LTM Revenue:    $215.94B
+  LTM Gross Margin: 71.1%
+  EV/LTM Revenue: 19.70x
+  LTM Rev Growth: 73.2%
+
+── Implied Price at EV/NTM Revenue Multiples ──
+  NTM Revenue Estimate: $365.47B
+
+  Multiple    Implied EV   Implied Price  vs Current
+        4x  $  1461.89B    $     62.26       -64.9%
+        5x  $  1827.36B    $     77.30       -56.4%
+        6x  $  2192.84B    $     92.34       -47.9%
+        7x  $  2558.31B    $    107.38       -39.4%
+        8x  $  2923.78B    $    122.42       -30.9%
+       10x  $  3654.73B    $    152.50       -13.9%
+       12x  $  4385.67B    $    182.58        +3.0% ←
+       15x  $  5482.09B    $    227.71       +28.5%
+
+── 3-Year Price Target Scenarios ──
+  (Terminal EV/Revenue approach, 3-year horizon)
+
+    Scenario     3yr Rev   EV Mult     2028 EV    Target    Upside
+      Bull 🐂  $ 766.45B       10x  $7664.51B  $239.08   +34.9%
+      Base 📊  $ 663.64B        7x  $4645.50B  $138.18   -22.0%
+      Bear 🐻  $ 513.46B        4x  $2053.85B  $ 59.15   -66.6%
+
+── Quarterly Revenue & Gross Profit Trend ──
+
+       Quarter     Revenue   GrossProfit     GM%        OpCF
+    2026-01-31  $68127.0M    $ 51093.0M   75.0%  $+36188.0M
+    2025-10-31  $57006.0M    $ 41849.0M   73.4%  $+23751.0M
+    2025-07-31  $46743.0M    $ 33853.0M   72.4%  $+15365.0M
+    2025-04-30  $44062.0M    $ 26668.0M   60.5%  $+27414.0M
+    2025-01-31  $39331.0M    $ 28723.0M   73.0%  $+16629.0M
+
